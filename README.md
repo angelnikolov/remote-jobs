@@ -2,14 +2,17 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**161 jobs, updated November 28, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**161 jobs, updated November 29, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
-## Frontend (21)
+## Frontend (22)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Xperteez Technology | [Sr. Full-Stack Software Engineer \| Global, Remote - Contract](https://www.remotefrontendjobs.com/cmwzjorhf0y36k96b4izr9kdd-sr-full-stack-software-engineer-global-remote-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $104k–$208k | Nov 27 |
+| Double | [Engineering Manager (BR based only)](https://www.remotefrontendjobs.com/cmwzjosti0y3kk96b6vp7mynh-engineering-manager-br-based-only?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Nov 27 |
+| WerQ AI | [Fullstack Engineer](https://www.remotefrontendjobs.com/cmwzfeono0x7wk96bap1twdbs-fullstack-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $150k–$200k | Nov 27 |
 | Jobgether | [Senior .Net Full Stack Software Engineer](https://www.remotefrontendjobs.com/cmwsrckwl1dim3q0umqtnnap2-senior-net-full-stack-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 23 |
 | CircleCI | [Staff Software Engineer](https://www.remotefrontendjobs.com/cmwo46zjs0gwt3q0uze6mkxuc-staff-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $195k–$265k | Nov 19 |
 | Appetiser Apps | [Junior Full-Stack Developer](https://www.remotefrontendjobs.com/cmwjtufac02g211elsbtwgfyo-junior-full-stack-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Nov 16 |
@@ -29,15 +32,15 @@ Looking for a first job? See [remote junior and internship developer jobs](JUNIO
 | 20four7va | [S-CPT-0047 User Interface (UI) Designer](https://www.remotefrontendjobs.com/cmw9dmmww0ojq4yqhb2fdc240-s-cpt-0047-user-interface-ui-designer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 9 |
 | Mi Águila | [FRONTEND DEVELOPER](https://www.remotefrontendjobs.com/cmw8a1bba0hg94yqh24nku6wn-frontend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Nov 8 |
 | RainFocus | [UI Developer](https://www.remotefrontendjobs.com/cmw9gw04m0oom4yqhm72zamd2-ui-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Nov 8 |
-| Circle | [Lead Engineer, Member Growth](https://www.remotefrontendjobs.com/cmw7bqvrn08eu4yqhnvcdkf0f-lead-engineer-member-growth?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 8 |
-| Hivex | [FullStack Developer (react + node.js)](https://www.remotefrontendjobs.com/cmw6qb4uc05kh4yqhs0043qx6-fullstack-developer-react-nodejs?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Nov 7 |
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Backend (121)
+## Backend (120)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Double | [Engineering Manager (BR based only)](https://www.remotebackendjobs.com/cmwzjosti0y3kk96b6vp7mynh-engineering-manager-br-based-only?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Nov 27 |
+| TuxCare | [Graduate Engineer (remote work)](https://www.remotebackendjobs.com/cmwzfeonm0x7dk96bbjx8a6c9-graduate-engineer-remote-work?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Nov 27 |
 | Jobgether | [Engineering Productivity Engineer](https://www.remotebackendjobs.com/cmwypov8e0tktk96b9ujixlf0-engineering-productivity-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 27 |
 | PointClickCare | [Principal Software Engineer](https://www.remotebackendjobs.com/cmwy48yc00qkvk96bs7xomwx2-principal-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | principal |  | Nov 26 |
 | Ping Identity | [Principal Software Engineer](https://www.remotebackendjobs.com/cmwy492ll0qmlk96bg7o6hwz1-principal-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | principal | $150k–$170k | Nov 26 |
@@ -156,9 +159,6 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Jobgether | [Infrastructure Operations Engineer](https://www.remotebackendjobs.com/cmw9cmbhw0o974yqhzqtwjf5t-infrastructure-operations-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 9 |
 | Jobgether | [Lead Engineer, Member Growth](https://www.remotebackendjobs.com/cmw98c2pn0nmf4yqhoty3ipha-lead-engineer-member-growth?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 9 |
 | Tydy | [Senior Software Engineer](https://www.remotebackendjobs.com/cmw8vgypo0l2p4yqhs286csyg-senior-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 9 |
-| Circle | [Lead Engineer, Member Growth](https://www.remotebackendjobs.com/cmw7bqvrn08eu4yqhnvcdkf0f-lead-engineer-member-growth?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 8 |
-| Agora | [Senior Infrastructure Engineer](https://www.remotebackendjobs.com/cmw6qaz5505j14yqhdo1nrohs-senior-infrastructure-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 7 |
-| Stone | [QUALITY ASSURANCE ENGINEER JR](https://www.remotebackendjobs.com/cmw6m0um1056t4yqhhouao1rz-quality-assurance-engineer-jr?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Nov 7 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
