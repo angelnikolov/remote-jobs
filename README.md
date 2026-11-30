@@ -2,14 +2,16 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**161 jobs, updated November 29, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**160 jobs, updated November 30, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
-## Frontend (22)
+## Frontend (20)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Airbnb | [Senior Web Engineer, Profile & Community](https://www.remotefrontendjobs.com/cmx1ga76t1cumk96bwins2w96-senior-web-engineer-profile-community?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $195k–$220k | Nov 28 |
+| ProudZone | [Founding Engineer (Native Mobile & Full Stack)](https://www.remotefrontendjobs.com/cmx0m9p3912zkk96b4x21v82j-founding-engineer-native-mobile-full-stack?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 28 |
 | Xperteez Technology | [Sr. Full-Stack Software Engineer \| Global, Remote - Contract](https://www.remotefrontendjobs.com/cmwzjorhf0y36k96b4izr9kdd-sr-full-stack-software-engineer-global-remote-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $104k–$208k | Nov 27 |
 | Double | [Engineering Manager (BR based only)](https://www.remotefrontendjobs.com/cmwzjosti0y3kk96b6vp7mynh-engineering-manager-br-based-only?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Nov 27 |
 | WerQ AI | [Fullstack Engineer](https://www.remotefrontendjobs.com/cmwzfeono0x7wk96bap1twdbs-fullstack-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $150k–$200k | Nov 27 |
@@ -28,17 +30,18 @@ Looking for a first job? See [remote junior and internship developer jobs](JUNIO
 | Social Discovery Group | [Senior Frontend Developer](https://www.remotefrontendjobs.com/cmwastvht0w9z4yqhr5akhydq-senior-frontend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 10 |
 | Jobgether | [Java Fullstack Software Engineer (Spring Boot / Angular)](https://www.remotefrontendjobs.com/cmwas239v0vwq4yqh074m7hjr-java-fullstack-software-engineer-spring-boot-angular?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Nov 10 |
 | Benrey | [Full Stack Software Developer](https://www.remotefrontendjobs.com/cmwb9r4w60yqq4yqhzmxjg4t7-full-stack-software-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Nov 10 |
-| ElevenLabs | [Full-Stack Engineer - ElevenAPI](https://www.remotefrontendjobs.com/cmw9hi21g0oz44yqhdnx2br2l-full-stack-engineer-elevenapi?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 9 |
-| 20four7va | [S-CPT-0047 User Interface (UI) Designer](https://www.remotefrontendjobs.com/cmw9dmmww0ojq4yqhb2fdc240-s-cpt-0047-user-interface-ui-designer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 9 |
-| Mi Águila | [FRONTEND DEVELOPER](https://www.remotefrontendjobs.com/cmw8a1bba0hg94yqh24nku6wn-frontend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Nov 8 |
-| RainFocus | [UI Developer](https://www.remotefrontendjobs.com/cmw9gw04m0oom4yqhm72zamd2-ui-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Nov 8 |
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Backend (120)
+## Backend (121)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Anthropic | [Data Center Controls Engineer](https://www.remotebackendjobs.com/cmx1ga76u1cuxk96bvel8lydx-data-center-controls-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $320k–$405k | Nov 28 |
+| Airbnb | [Software Engineer, Payments](https://www.remotebackendjobs.com/cmx1ga76t1culk96bmguo7nnz-software-engineer-payments?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid | $162k–$186k | Nov 28 |
+| Xperteez Technology | [Software Engineer - Backend \| Global, Remote - Contract](https://www.remotebackendjobs.com/cmx0dozql11yrk96boihhykl7-software-engineer-backend-global-remote-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $104k–$208k | Nov 28 |
+| TuxCare | [C Developer Intern (remote work)](https://www.remotebackendjobs.com/cmx09flz511fgk96bytbkua30-c-developer-intern-remote-work?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | intern |  | Nov 28 |
+| Xperteez Technology | [Software Engineer \| Global, Remote - Contract](https://www.remotebackendjobs.com/cmx09flz511fhk96bm6n8ek5x-software-engineer-global-remote-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $104k–$208k | Nov 28 |
 | Double | [Engineering Manager (BR based only)](https://www.remotebackendjobs.com/cmwzjosti0y3kk96b6vp7mynh-engineering-manager-br-based-only?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Nov 27 |
 | TuxCare | [Graduate Engineer (remote work)](https://www.remotebackendjobs.com/cmwzfeonm0x7dk96bbjx8a6c9-graduate-engineer-remote-work?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Nov 27 |
 | Jobgether | [Engineering Productivity Engineer](https://www.remotebackendjobs.com/cmwypov8e0tktk96b9ujixlf0-engineering-productivity-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 27 |
@@ -119,7 +122,6 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Ilia | [PL/SR Desenvolvimento Full Stack (Java e React.js)](https://www.remotebackendjobs.com/cmwjgzxz900al11elx2plk575-plsr-desenvolvimento-full-stack-java-e-reactjs?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 16 |
 | Jobgether | [Systems Engineer, Experiments & Integration (Mid/Senior/Principal)](https://www.remotebackendjobs.com/cmwjgzxz800ai11el4dualtft-systems-engineer-experiments-integration-midseniorprincipal?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | principal | $160k–$220k | Nov 16 |
 | Jobgether | [Senior Fullstack Developer](https://www.remotebackendjobs.com/cmwjgzxz800ah11el0ub2fjkj-senior-fullstack-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 16 |
-| Social Discovery Group | [NLP Engineer](https://www.remotebackendjobs.com/cmwj0duo40151k8s766tl9q43-nlp-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 16 |
 | Clickhouse | [Sr. Software Engineer - Enterprise Features & Orchestration](https://www.remotebackendjobs.com/cmwivjws50dg6cr6lrcs88kqs-sr-software-engineer-enterprise-features-orchestration?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 16 |
 | Xperteez Technology | [🌍 Junior Machine Learning Engineer, Remote- Contract](https://www.remotebackendjobs.com/cmwieenfs0bdccr6lk9e8mzgk-junior-machine-learning-engineer-remote-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $125k–$250k | Nov 15 |
 | Nethermind | [IT Department Lead - Remote, Worldwide](https://www.remotebackendjobs.com/cmwhx8sf408hlcr6l6kxcs4lr-it-department-lead-remote-worldwide?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 15 |
@@ -156,9 +158,6 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Benrey | [Full Stack Software Developer](https://www.remotebackendjobs.com/cmwb9r4w60yqq4yqhzmxjg4t7-full-stack-software-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Nov 10 |
 | Anyone AI | [Backend Developer (Chile)](https://www.remotebackendjobs.com/cmw9triuf0q7r4yqh9zou0ket-backend-developer-chile?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Nov 9 |
 | 20four7va | [T-CPT-11757 Web & IT Systems Administrator Virtual Assistant](https://www.remotebackendjobs.com/cmw9q625p0q1w4yqh31k8ks1d-t-cpt-11757-web-it-systems-administrator-virtual-assistant?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 9 |
-| Jobgether | [Infrastructure Operations Engineer](https://www.remotebackendjobs.com/cmw9cmbhw0o974yqhzqtwjf5t-infrastructure-operations-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 9 |
-| Jobgether | [Lead Engineer, Member Growth](https://www.remotebackendjobs.com/cmw98c2pn0nmf4yqhoty3ipha-lead-engineer-member-growth?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 9 |
-| Tydy | [Senior Software Engineer](https://www.remotebackendjobs.com/cmw8vgypo0l2p4yqhs286csyg-senior-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 9 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
