@@ -2,7 +2,7 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**171 jobs, updated December 9, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**167 jobs, updated December 10, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
@@ -29,10 +29,16 @@ Looking for a first job? See [remote junior and internship developer jobs](JUNIO
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Backend (137)
+## Backend (133)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Jobgether | [Senior Backend Engineer, Billing, and Data](https://www.remotebackendjobs.com/cmxfqohfa13081lfb0ijdv1ly-senior-backend-engineer-billing-and-data?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $36k–$41k | Dec 9 |
+| Sezzle | [Senior Software Engineer (Colombia)](https://www.remotebackendjobs.com/cmxese66g0yiy1lfbiko91ury-senior-software-engineer-colombia?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $60k–$114k | Dec 8 |
+| Sezzle | [Senior Software Engineer (Chile)](https://www.remotebackendjobs.com/cmxese66g0yiz1lfbamg4or46-senior-software-engineer-chile?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $60k–$114k | Dec 8 |
+| Instacart | [Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team](https://www.remotebackendjobs.com/cmxese66h0yj11lfbidcm6dsp-engineering-manager-data-infrastructure-data-foundations-data-governance-team?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager | $230k–$243k | Dec 8 |
+| Coinbase | [Security Engineer, Corporate Security](https://www.remotebackendjobs.com/cmxese66h0yj71lfbpcp3sdio-security-engineer-corporate-security?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid | $179k | Dec 8 |
+| Ping Identity | [VP, Global Head of Commercial Transactions](https://www.remotebackendjobs.com/cmxese66h0yj81lfbt2hd37sv-vp-global-head-of-commercial-transactions?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | executive |  | Dec 8 |
 | Jobgether | [Middle AI Security Engineer](https://www.remotebackendjobs.com/cmxeb8oq70wvl1lfbma0vl3fk-middle-ai-security-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 8 |
 | BlackSky | [Sr Software Engineer, Core Services](https://www.remotebackendjobs.com/cmxeb8oq70wvq1lfbg6qefwe3-sr-software-engineer-core-services?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 8 |
 | Jobgether | [Senior Platform Engineer - AI Resilience & Security Enhancements (Contract)](https://www.remotebackendjobs.com/cmxdh8isz0tvj1lfbzpuk7mms-senior-platform-engineer-ai-resilience-security-enhancements-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 7 |
@@ -160,16 +166,6 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Supabase | [Storage Platform Engineer](https://www.remotebackendjobs.com/cmwnnqml10e803q0uw1mzlk6z-storage-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 19 |
 | EMCD | [Senior Go Developer (Blockchain & Ledger)](https://www.remotebackendjobs.com/cmwnn0w110dtp3q0ulovkk92a-senior-go-developer-blockchain-ledger?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 19 |
 | Tether.io | [Bare Developer (100% Remote - Worldwide) - C / JavaScript](https://www.remotebackendjobs.com/cmwopm31v0kal3q0u5j7obnhw-bare-developer-100-remote-worldwide-c-javascript?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 19 |
-| micro1 | [Software Engineer (Electron.js)](https://www.remotebackendjobs.com/cmwmt0yg2096d3q0u7s4ixw4u-software-engineer-electronjs?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $150k–$220k | Nov 18 |
-| Ramp | [Research Engineer, Agentic Systems](https://www.remotebackendjobs.com/cmwmt137w09793q0uyf497u11-research-engineer-agentic-systems?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 18 |
-| EverTrue | [Solutions Engineer](https://www.remotebackendjobs.com/cmwmkgbbj07lq3q0u2x17fzy9-solutions-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid | $105k–$115k | Nov 18 |
-| Canonical | [Software Engineer - Python and K8s](https://www.remotebackendjobs.com/cmwmg5rqz06ze3q0umy1hckuv-software-engineer-python-and-k8s?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 18 |
-| Canonical | [Software Support Engineer](https://www.remotebackendjobs.com/cmwmg5rr006zk3q0u0i5etzrn-software-support-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 18 |
-| Canonical | [Software Engineer, Cloud - Sustaining Engineering](https://www.remotebackendjobs.com/cmwmg5rr006zs3q0usx17fz9x-software-engineer-cloud-sustaining-engineering?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 18 |
-| Canonical | [Cloud Solutions Architect - Alliances](https://www.remotebackendjobs.com/cmwmg5rr207063q0uj6uzx7ip-cloud-solutions-architect-alliances?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 18 |
-| Canonical | [Engineering Manager - AppArmor](https://www.remotebackendjobs.com/cmwmg5rr207053q0uno04jfl5-engineering-manager-apparmor?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Nov 18 |
-| Canonical | [Engineering Manager, Managed Services](https://www.remotebackendjobs.com/cmwmg5rr2070a3q0uzii7mtfs-engineering-manager-managed-services?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Nov 18 |
-| Jobgether | [Senior Database Administrator - Core Infrastructure](https://www.remotebackendjobs.com/cmwmbviqk06d53q0u56ef5b3w-senior-database-administrator-core-infrastructure?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 18 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
