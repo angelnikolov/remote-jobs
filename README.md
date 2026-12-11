@@ -2,11 +2,11 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**167 jobs, updated December 10, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**173 jobs, updated December 11, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
-## Frontend (16)
+## Frontend (15)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
@@ -25,15 +25,31 @@ Looking for a first job? See [remote junior and internship developer jobs](JUNIO
 | Double | [Engineering Manager (BR based only)](https://www.remotefrontendjobs.com/cmwzjosti0y3kk96b6vp7mynh-engineering-manager-br-based-only?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Nov 27 |
 | WerQ AI | [Fullstack Engineer](https://www.remotefrontendjobs.com/cmwzfeono0x7wk96bap1twdbs-fullstack-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $150k–$200k | Nov 27 |
 | Jobgether | [Senior .Net Full Stack Software Engineer](https://www.remotefrontendjobs.com/cmwsrckwl1dim3q0umqtnnap2-senior-net-full-stack-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 23 |
-| CircleCI | [Staff Software Engineer](https://www.remotefrontendjobs.com/cmwo46zjs0gwt3q0uze6mkxuc-staff-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $195k–$265k | Nov 19 |
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Backend (133)
+## Backend (137)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Highmetric | [CONTRACTOR: Zendesk Integration Specialist](https://www.remotebackendjobs.com/cmxh64lmi18lo1lfbk2rmyxk0-contractor-zendesk-integration-specialist?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 10 |
+| Mozilla | [Senior Machine Learning Engineer](https://www.remotebackendjobs.com/cmxh1uf4917sb1lfbuf5c41mw-senior-machine-learning-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 10 |
+| Dropbox | [Staff Backend Product Software Engineer, Tigris Agent Cloud](https://www.remotebackendjobs.com/cmxgtbjzb17fi1lfbonz5bqr4-staff-backend-product-software-engineer-tigris-agent-cloud?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $248k–$336k | Dec 9 |
+| TensorPass | [Platform Engineer](https://www.remotebackendjobs.com/cmxgt9bhs17cz1lfbpz399iaw-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 9 |
+| Dropbox | [Staff Infrastructure Software Engineer, Tigris Agent Cloud](https://www.remotebackendjobs.com/cmxgkqtdc16hu1lfb9oeo5f6q-staff-infrastructure-software-engineer-tigris-agent-cloud?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $248k–$336k | Dec 9 |
+| Anthropic | [Staff / Senior Data Center Security Engineer](https://www.remotebackendjobs.com/cmxh64yep18m51lfbyppzhd89-staff-senior-data-center-security-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $320k–$405k | Dec 9 |
+| Anthropic | [Staff+ Application Security Engineer](https://www.remotebackendjobs.com/cmxh64yep18m61lfb95hcx6ea-staff-application-security-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $320k–$485k | Dec 9 |
+| JFrog | [Vice Presentation of Professional Services](https://www.remotebackendjobs.com/cmxh64yep18m71lfb3p1l88w2-vice-presentation-of-professional-services?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $290k–$315k | Dec 9 |
+| GitLab | [Engineering Manager, Switchboard](https://www.remotebackendjobs.com/cmxh64yeo18m11lfbk7hcpzt7-engineering-manager-switchboard?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Dec 9 |
+| Grafana Labs | [AI Staff Application Security Engineer \| Ireland \| Remote](https://www.remotebackendjobs.com/cmxh64yep18m91lfbgtvfaf4p-ai-staff-application-security-engineer-ireland-remote?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 9 |
+| Ensono | [Manager, AI Ops & Platform Engineering](https://www.remotebackendjobs.com/cmxggenxb15ua1lfbf8sqq7o5-manager-ai-ops-platform-engineering?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Dec 9 |
+| Doma | [Senior Platform Engineer](https://www.remotebackendjobs.com/cmxggenxc15uc1lfbm7z1fol1-senior-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
+| Reddit | [Sr. Machine Learning Engineer](https://www.remotebackendjobs.com/cmxggenxc15ud1lfb3hgmb9f1-sr-machine-learning-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
+| Jobgether | [Software Engineer 3, Search Backend](https://www.remotebackendjobs.com/cmxg7txy114v11lfb6g352rg3-software-engineer-3-search-backend?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
+| Jobgether | [AI Workflow Automation Specialist](https://www.remotebackendjobs.com/cmxfz9e0c13wp1lfbr4fwzy3s-ai-workflow-automation-specialist?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid | $35k–$44k | Dec 9 |
+| Sezzle | [Senior Software Engineer (Mexico)](https://www.remotebackendjobs.com/cmxh64yep18m31lfbu4bz90nz-senior-software-engineer-mexico?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $60k–$114k | Dec 9 |
 | Jobgether | [Senior Backend Engineer, Billing, and Data](https://www.remotebackendjobs.com/cmxfqohfa13081lfb0ijdv1ly-senior-backend-engineer-billing-and-data?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $36k–$41k | Dec 9 |
+| Make | [Backend Engineer](https://www.remotebackendjobs.com/cmxgt9th017dv1lfb4791m0lx-backend-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 8 |
 | Sezzle | [Senior Software Engineer (Colombia)](https://www.remotebackendjobs.com/cmxese66g0yiy1lfbiko91ury-senior-software-engineer-colombia?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $60k–$114k | Dec 8 |
 | Sezzle | [Senior Software Engineer (Chile)](https://www.remotebackendjobs.com/cmxese66g0yiz1lfbamg4or46-senior-software-engineer-chile?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $60k–$114k | Dec 8 |
 | Instacart | [Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team](https://www.remotebackendjobs.com/cmxese66h0yj11lfbidcm6dsp-engineering-manager-data-infrastructure-data-foundations-data-governance-team?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager | $230k–$243k | Dec 8 |
@@ -153,26 +169,16 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Elvoro | [AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd](https://www.remotebackendjobs.com/cmwp2hkog0mmt3q0uro4wx01f-ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 20 |
 | Jobgether | [Senior AI Engineer (Internal Tools & Agents)](https://www.remotebackendjobs.com/cmwp2hcu10mk83q0uwmzcrs9h-senior-ai-engineer-internal-tools-agents?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 20 |
 | Storyblok | [Senior Product Architect](https://www.remotebackendjobs.com/cmwq50zvg0sjd3q0uq9vvs178-senior-product-architect?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 20 |
-| BeyondTrust | [Inside Solutions Engineer](https://www.remotebackendjobs.com/cmwp2hhod0mlt3q0ub4sj6f88-inside-solutions-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Nov 20 |
-| Squarespace | [Senior Security Engineer](https://www.remotebackendjobs.com/cmwp2hhod0mlp3q0u6tfp019f-senior-security-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $118k–$207k | Nov 20 |
-| PagerDuty | [Forward Deployed Engineer (SDEV)](https://www.remotebackendjobs.com/cmwp2hhod0mlv3q0utbato7wg-forward-deployed-engineer-sdev?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $191k–$289k | Nov 20 |
-| Storyblok | [Senior DevOps Engineer II - Europe](https://www.remotebackendjobs.com/cmwq0qmwv0s183q0uetzj2c80-senior-devops-engineer-ii-europe?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 20 |
-| AbbVie | [Software Engineer - Information Security](https://www.remotebackendjobs.com/cmwo46lti0gvq3q0umywqamj7-software-engineer-information-security?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 19 |
-| Talan | [Senior Oracle APEX Developer](https://www.remotebackendjobs.com/cmwo46lti0gvs3q0utnm8vdjv-senior-oracle-apex-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 19 |
-| Airbnb | [Senior Data Engineer Tech Foundations](https://www.remotebackendjobs.com/cmwo46zjs0gwx3q0uy4pijan0-senior-data-engineer-tech-foundations?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $196k–$230k | Nov 19 |
-| Dropbox | [Application Security Engineer](https://www.remotebackendjobs.com/cmwo46zjs0gwv3q0u712u6txd-application-security-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid | $194k–$262k | Nov 19 |
-| Gemini | [Senior Manager, Platform Security](https://www.remotebackendjobs.com/cmwo46zjs0gww3q0u54v7q3mw-senior-manager-platform-security?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager | $195k–$300k | Nov 19 |
-| Jobgether | [Principal Engineer - Liquidity](https://www.remotebackendjobs.com/cmwnvlst90f8h3q0uw1k6t3et-principal-engineer-liquidity?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | principal |  | Nov 19 |
-| Supabase | [Storage Platform Engineer](https://www.remotebackendjobs.com/cmwnnqml10e803q0uw1mzlk6z-storage-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 19 |
-| EMCD | [Senior Go Developer (Blockchain & Ledger)](https://www.remotebackendjobs.com/cmwnn0w110dtp3q0ulovkk92a-senior-go-developer-blockchain-ledger?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 19 |
-| Tether.io | [Bare Developer (100% Remote - Worldwide) - C / JavaScript](https://www.remotebackendjobs.com/cmwopm31v0kal3q0u5j7obnhw-bare-developer-100-remote-worldwide-c-javascript?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 19 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Java (18)
+## Java (21)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| TensorPass | [Android Engineer](https://www.remotejavajobs.com/cmxgt9bhs17d11lfblip9rx79-android-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 9 |
+| Reddit | [Sr. Machine Learning Engineer](https://www.remotejavajobs.com/cmxggenxc15ud1lfb3hgmb9f1-sr-machine-learning-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
+| Jobgether | [Software Engineer 3, Search Backend](https://www.remotejavajobs.com/cmxg7txy114v11lfb6g352rg3-software-engineer-3-search-backend?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
 | BlackSky | [Sr Software Engineer, Core Services](https://www.remotejavajobs.com/cmxeb8oq70wvq1lfbg6qefwe3-sr-software-engineer-core-services?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 8 |
 | Alten | [Développeur Java IA (H/F)](https://www.remotejavajobs.com/cmxd4dy2e0sht1lfbcgt6ppnc-dveloppeur-java-ia-hf?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 7 |
 | Alten | [ECM Fullstack Entwickler (all gender)](https://www.remotejavajobs.com/cmxd036t30rv31lfbqde5se72-ecm-fullstack-entwickler-all-gender?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 7 |
