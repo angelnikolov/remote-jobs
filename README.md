@@ -2,11 +2,11 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**175 jobs, updated December 13, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**180 jobs, updated December 14, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
-## Frontend (19)
+## Frontend (18)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
@@ -28,14 +28,19 @@ Looking for a first job? See [remote junior and internship developer jobs](JUNIO
 | Xperteez Technology | [Sr. Full-Stack Software Engineer \| Global, Remote - Contract](https://www.remotefrontendjobs.com/cmwzjorhf0y36k96b4izr9kdd-sr-full-stack-software-engineer-global-remote-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $104k–$208k | Nov 27 |
 | Double | [Engineering Manager (BR based only)](https://www.remotefrontendjobs.com/cmwzjosti0y3kk96b6vp7mynh-engineering-manager-br-based-only?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Nov 27 |
 | WerQ AI | [Fullstack Engineer](https://www.remotefrontendjobs.com/cmwzfeono0x7wk96bap1twdbs-fullstack-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $150k–$200k | Nov 27 |
-| Jobgether | [Senior .Net Full Stack Software Engineer](https://www.remotefrontendjobs.com/cmwsrckwl1dim3q0umqtnnap2-senior-net-full-stack-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 23 |
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Backend (136)
+## Backend (138)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Juakali | [Senior DevOp's Engineer](https://www.remotebackendjobs.com/cmxkzairv0sycvwor1qy4hmjv-senior-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 12 |
+| Ping Identity | [Staff Software Quality Engineer](https://www.remotebackendjobs.com/cmxlgg6x3132nvwor9ksclp0g-staff-software-quality-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 12 |
+| Coinbase | [Security Engineer, Infrastructure](https://www.remotebackendjobs.com/cmxlgg6x3132pvworn17gx9z1-security-engineer-infrastructure?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $179k | Dec 12 |
+| Twilio | [Machine Learning Engineer L3](https://www.remotebackendjobs.com/cmxkqpz5o0ppqvwor1ez5dnkh-machine-learning-engineer-l3?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 12 |
+| Twilio | [Machine Learning Engineer L2](https://www.remotebackendjobs.com/cmxkqpz5o0ppsvwormgc40rj1-machine-learning-engineer-l2?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 12 |
+| Twilio | [Software Engineer (L2)](https://www.remotebackendjobs.com/cmxkqpz5o0pprvworvimmwfly-software-engineer-l2?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 12 |
 | LaunchDarkly | [Senior Partner Account Manager, SI/GSI](https://www.remotebackendjobs.com/cmxjjuy7y0a00vworfi6ppvcv-senior-partner-account-manager-sigsi?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager | $222k–$339k | Dec 11 |
 | micro1 | [Full Stack Developer](https://www.remotebackendjobs.com/cmxjfkc7e08dvvwordvsyz06m-full-stack-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $135k–$250k | Dec 11 |
 | micro1 | [Backend Engineer](https://www.remotebackendjobs.com/cmxjfkc7e08duvwor6vdtc8zu-backend-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $135k–$250k | Dec 11 |
@@ -168,17 +173,17 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | 15Five | [Senior AI Platform Engineer](https://www.remotebackendjobs.com/cmwu6sula02y6k96bnpjdw5h6-senior-ai-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 24 |
 | GitLab | [Applied AI Engineer, Enterprise AI](https://www.remotebackendjobs.com/cmwu6sula02y4k96b4ly57cs2-applied-ai-engineer-enterprise-ai?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 23 |
 | Kiss My Apps | [Back-End Engineer (Wellbeing product)](https://www.remotebackendjobs.com/cmwt47h6r009e1410olcv1jj5-back-end-engineer-wellbeing-product?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Nov 23 |
-| Jobgether | [Senior .Net Full Stack Software Engineer](https://www.remotebackendjobs.com/cmwsrckwl1dim3q0umqtnnap2-senior-net-full-stack-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 23 |
-| Jobgether | [Unity Software Development Engineer in Test (SDET)](https://www.remotebackendjobs.com/cmwsrckwl1dil3q0u4gwv1ebc-unity-software-development-engineer-in-test-sdet?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 23 |
-| Wonderful | [Forward Deployed Engineer](https://www.remotebackendjobs.com/cmws1mlba19jn3q0u5xyvbyit-forward-deployed-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 22 |
-| Wonderful | [Site CTO](https://www.remotebackendjobs.com/cmwrorqgz17v83q0ujl15r7ib-site-cto?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | executive |  | Nov 22 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Java (20)
+## Java (24)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Juakali | [Senior DevOp's Engineer](https://www.remotejavajobs.com/cmxkzairv0sycvwor1qy4hmjv-senior-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 12 |
+| Twilio | [Machine Learning Engineer L3](https://www.remotejavajobs.com/cmxkqpz5o0ppqvwor1ez5dnkh-machine-learning-engineer-l3?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 12 |
+| Twilio | [Machine Learning Engineer L2](https://www.remotejavajobs.com/cmxkqpz5o0ppsvwormgc40rj1-machine-learning-engineer-l2?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 12 |
+| Twilio | [Software Engineer (L2)](https://www.remotejavajobs.com/cmxkqpz5o0pprvworvimmwfly-software-engineer-l2?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 12 |
 | HYPR | [Senior Software Engineer - AgentPass](https://www.remotejavajobs.com/cmxj6ztfv05c9vwor4nkg4z64-senior-software-engineer-agentpass?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 11 |
 | Juakali | [Senior DevOps Engineer](https://www.remotejavajobs.com/cmxilk2rs0egq6f11ck9ti6k0-senior-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 11 |
 | Toast | [Staff Software Engineer](https://www.remotejavajobs.com/cmxi04ovf070e6f11ks0rzz1r-staff-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 10 |
