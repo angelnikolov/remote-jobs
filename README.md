@@ -2,7 +2,7 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**180 jobs, updated December 14, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**177 jobs, updated December 15, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
@@ -31,10 +31,13 @@ Looking for a first job? See [remote junior and internship developer jobs](JUNIO
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Backend (138)
+## Backend (135)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Mirantis | [Senior Kubernetes Software Engineer](https://www.remotebackendjobs.com/cmxmj0ziv038ve0mvsko0p6pq-senior-kubernetes-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 13 |
+| Dropbox | [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://www.remotebackendjobs.com/cmxmeqilk01f3e0mvux6as0f2-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $162k–$219k | Dec 13 |
+| Anthropic | [Staff+ Software Engineer, Deployment](https://www.remotebackendjobs.com/cmxmeqilk01f4e0mvosczwyiz-staff-software-engineer-deployment?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $405k–$485k | Dec 13 |
 | Juakali | [Senior DevOp's Engineer](https://www.remotebackendjobs.com/cmxkzairv0sycvwor1qy4hmjv-senior-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 12 |
 | Ping Identity | [Staff Software Quality Engineer](https://www.remotebackendjobs.com/cmxlgg6x3132nvwor9ksclp0g-staff-software-quality-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 12 |
 | Coinbase | [Security Engineer, Infrastructure](https://www.remotebackendjobs.com/cmxlgg6x3132pvworn17gx9z1-security-engineer-infrastructure?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $179k | Dec 12 |
@@ -44,6 +47,7 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | LaunchDarkly | [Senior Partner Account Manager, SI/GSI](https://www.remotebackendjobs.com/cmxjjuy7y0a00vworfi6ppvcv-senior-partner-account-manager-sigsi?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager | $222k–$339k | Dec 11 |
 | micro1 | [Full Stack Developer](https://www.remotebackendjobs.com/cmxjfkc7e08dvvwordvsyz06m-full-stack-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $135k–$250k | Dec 11 |
 | micro1 | [Backend Engineer](https://www.remotebackendjobs.com/cmxjfkc7e08duvwor6vdtc8zu-backend-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $135k–$250k | Dec 11 |
+| Chess.com | [Software Engineer, ChessKid](https://www.remotebackendjobs.com/cmxmf948501qve0mvx22182su-software-engineer-chesskid?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 11 |
 | HYPR | [Senior Software Engineer - AgentPass](https://www.remotebackendjobs.com/cmxj6ztfv05c9vwor4nkg4z64-senior-software-engineer-agentpass?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 11 |
 | Cyberhaven | [Senior/Staff Software Engineer - Endpoint Inspector](https://www.remotebackendjobs.com/cmxiu4oy000lcvwortbwgzvsn-seniorstaff-software-engineer-endpoint-inspector?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 11 |
 | Juakali | [Senior DevOps Engineer](https://www.remotebackendjobs.com/cmxilk2rs0egq6f11ck9ti6k0-senior-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 11 |
@@ -166,13 +170,6 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Mirantis | [AI Infrastructure & Platform Operations Engineer (remote in the EU)](https://www.remotebackendjobs.com/cmwv0spcf0808k96bgtvk9bl7-ai-infrastructure-platform-operations-engineer-remote-in-the-eu?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 24 |
 | Jobgether | [Senior Software Engineer, Bot Detection (Client-Side & Signals)](https://www.remotebackendjobs.com/cmwv0spce0800k96bpp194o5s-senior-software-engineer-bot-detection-client-side-signals?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 24 |
 | Jobgether | [Principal Data Center & Cloud Engineering Lead and Strategist - Remote (Seattle, WA)](https://www.remotebackendjobs.com/cmwv0spcf0807k96bzj7yvwst-principal-data-center-cloud-engineering-lead-and-strategist-remote-seattle-wa?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | principal |  | Nov 24 |
-| Gemini | [Staff Platform Security Engineer](https://www.remotebackendjobs.com/cmwus89qu0685k96bvw31stcq-staff-platform-security-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $168k–$240k | Nov 24 |
-| Gemini | [Staff Platform Engineer](https://www.remotebackendjobs.com/cmwus89qv0686k96bur29bpim-staff-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $168k–$240k | Nov 24 |
-| Featherless AI | [Machine Learning Engineer — Multilingual Data](https://www.remotebackendjobs.com/cmwu2idqc02efk96bguixhya5-machine-learning-engineer-multilingual-data?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Nov 24 |
-| Samsara | [Software Engineer II](https://www.remotebackendjobs.com/cmwu6sul902xek96b7tv12yfa-software-engineer-ii?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Nov 24 |
-| 15Five | [Senior AI Platform Engineer](https://www.remotebackendjobs.com/cmwu6sula02y6k96bnpjdw5h6-senior-ai-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 24 |
-| GitLab | [Applied AI Engineer, Enterprise AI](https://www.remotebackendjobs.com/cmwu6sula02y4k96b4ly57cs2-applied-ai-engineer-enterprise-ai?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 23 |
-| Kiss My Apps | [Back-End Engineer (Wellbeing product)](https://www.remotebackendjobs.com/cmwt47h6r009e1410olcv1jj5-back-end-engineer-wellbeing-product?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Nov 23 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
