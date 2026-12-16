@@ -2,14 +2,16 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**177 jobs, updated December 15, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**176 jobs, updated December 16, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
-## Frontend (18)
+## Frontend (20)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Jobgether | [AEM Frontend Developer (cockpit)](https://www.remotefrontendjobs.com/cmxo71dev07o4v0jc59akjq9y-aem-frontend-developer-cockpit?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 15 |
+| Talentuch | [FullStack Developer - web and mobile (Python/mobile stack/TypeScript) - Based in Europe only](https://www.remotefrontendjobs.com/cmxndt9uo04t0hkn9ozeb8blq-fullstack-developer-web-and-mobile-pythonmobile-stacktypescript-based-in-europe-only?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 14 |
 | micro1 | [Frontend Engineer](https://www.remotefrontendjobs.com/cmxjfkc7e08dtvworspnyklop-frontend-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $135k–$250k | Dec 11 |
 | micro1 | [Full Stack Developer](https://www.remotefrontendjobs.com/cmxjfkc7e08dvvwordvsyz06m-full-stack-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $135k–$250k | Dec 11 |
 | Hivex | [Full-Stack Developer (Angular/Django)](https://www.remotefrontendjobs.com/cmxhvu6rf05e66f11s4jz1bh9-full-stack-developer-angulardjango?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
@@ -31,10 +33,13 @@ Looking for a first job? See [remote junior and internship developer jobs](JUNIO
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Backend (135)
+## Backend (133)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Supabase | [SecOps Engineer](https://www.remotebackendjobs.com/cmxndm7ev04rrhkn9zv99ihvl-secops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 14 |
+| Talentuch | [FullStack Developer - web and mobile (Python/mobile stack/TypeScript) - Based in Europe only](https://www.remotebackendjobs.com/cmxndt9uo04t0hkn9ozeb8blq-fullstack-developer-web-and-mobile-pythonmobile-stacktypescript-based-in-europe-only?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 14 |
+| Bee Talents | [Automation Test Engineer](https://www.remotebackendjobs.com/cmxnd16u60482hkn9mg9n5klq-automation-test-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 14 |
 | Mirantis | [Senior Kubernetes Software Engineer](https://www.remotebackendjobs.com/cmxmj0ziv038ve0mvsko0p6pq-senior-kubernetes-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 13 |
 | Dropbox | [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://www.remotebackendjobs.com/cmxmeqilk01f3e0mvux6as0f2-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $162k–$219k | Dec 13 |
 | Anthropic | [Staff+ Software Engineer, Deployment](https://www.remotebackendjobs.com/cmxmeqilk01f4e0mvosczwyiz-staff-software-engineer-deployment?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $405k–$485k | Dec 13 |
@@ -99,7 +104,6 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Sezzle | [Senior Payments Engineer — Acquiring & Payment Processing](https://www.remotebackendjobs.com/cmxaz80s10j8y1lfb4hr55k40-senior-payments-engineer-acquiring-payment-processing?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $60k–$114k | Dec 5 |
 | Jibble Group | [Site Reliability Engineer (DevOps)](https://www.remotebackendjobs.com/cmxaz80s10j971lfb6mplz8yp-site-reliability-engineer-devops?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 5 |
 | ZoomInfo Technologies | [Principal Software Engineer (Applied AI)](https://www.remotebackendjobs.com/cmxaz80s10j911lfb09pspxkf-principal-software-engineer-applied-ai?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | principal | $164k–$257k | Dec 5 |
-| Leantechniques | [Java Engineer II](https://www.remotebackendjobs.com/cmx9bi11c0efd1lfbh64yidw9-java-engineer-ii?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 4 |
 | Databricks | [Associate Forward Deployed Engineer (FDE)](https://www.remotebackendjobs.com/cmx92ms120def1lfbjb61xgj5-associate-forward-deployed-engineer-fde?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Dec 4 |
 | Sezzle | [Junior Software Engineer (Brazil)](https://www.remotebackendjobs.com/cmx92ms120deg1lfbahv3woo1-junior-software-engineer-brazil?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $18k–$32k | Dec 4 |
 | Sezzle | [Junior Software Engineer (Argentina)](https://www.remotebackendjobs.com/cmx92ms120deh1lfb1wvq5yah-junior-software-engineer-argentina?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $18k–$32k | Dec 4 |
@@ -166,14 +170,10 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Hivex | [C# developer](https://www.remotebackendjobs.com/cmwwg8fap0g3rk96bfsy4pv42-c-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Nov 25 |
 | Supabase | [Product Security Engineer](https://www.remotebackendjobs.com/cmwvzh61s0duxk96b9vdhhy0h-product-security-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 25 |
 | micro1 | [AWS Console Specialist](https://www.remotebackendjobs.com/cmwvz37rn0dj9k96bybzm5157-aws-console-specialist?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $146k–$270k | Nov 25 |
-| Tether.io | [Senior Devops Engineer (100% Remote, Worldwide)](https://www.remotebackendjobs.com/cmwwt3fuo0igpk96b37vin3ac-senior-devops-engineer-100-remote-worldwide?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 24 |
-| Mirantis | [AI Infrastructure & Platform Operations Engineer (remote in the EU)](https://www.remotebackendjobs.com/cmwv0spcf0808k96bgtvk9bl7-ai-infrastructure-platform-operations-engineer-remote-in-the-eu?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 24 |
-| Jobgether | [Senior Software Engineer, Bot Detection (Client-Side & Signals)](https://www.remotebackendjobs.com/cmwv0spce0800k96bpp194o5s-senior-software-engineer-bot-detection-client-side-signals?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Nov 24 |
-| Jobgether | [Principal Data Center & Cloud Engineering Lead and Strategist - Remote (Seattle, WA)](https://www.remotebackendjobs.com/cmwv0spcf0807k96bzj7yvwst-principal-data-center-cloud-engineering-lead-and-strategist-remote-seattle-wa?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | principal |  | Nov 24 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Java (24)
+## Java (23)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
@@ -191,7 +191,6 @@ More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=gi
 | BlackSky | [Sr Software Engineer, Core Services](https://www.remotejavajobs.com/cmxeb8oq70wvq1lfbg6qefwe3-sr-software-engineer-core-services?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 8 |
 | Alten | [Développeur Java IA (H/F)](https://www.remotejavajobs.com/cmxd4dy2e0sht1lfbcgt6ppnc-dveloppeur-java-ia-hf?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 7 |
 | Alten | [ECM Fullstack Entwickler (all gender)](https://www.remotejavajobs.com/cmxd036t30rv31lfbqde5se72-ecm-fullstack-entwickler-all-gender?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 7 |
-| Leantechniques | [Java Engineer II](https://www.remotejavajobs.com/cmx9bi11c0efd1lfbh64yidw9-java-engineer-ii?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 4 |
 | Elastic | [Software Engineering Manager - Search Relevance - Elasticsearch](https://www.remotejavajobs.com/cmx6gbej702141lfbfi435zbw-software-engineering-manager-search-relevance-elasticsearch?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager | $24k | Dec 2 |
 | Jobgether | [Sr Lead, Developer Education & Engagement](https://www.remotejavajobs.com/cmx6c121u01m01lfb95mk0mv7-sr-lead-developer-education-engagement?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 2 |
 | Abstria | [Software Developer](https://www.remotejavajobs.com/cmx5dqpcd0b2017jzu1me33vy-software-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 1 |
