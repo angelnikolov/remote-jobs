@@ -2,14 +2,16 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**177 jobs, updated December 18, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**182 jobs, updated December 19, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
-## Frontend (23)
+## Frontend (22)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Natera | [Senior Software Engineer](https://www.remotefrontendjobs.com/cmxs4hyk40c4vbs92zdrkdmo5-senior-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 17 |
+| Devoteam | [Nearshore Sector \| Full Stack & Mobile Engineer (.NET Core, React, Capacitor)](https://www.remotefrontendjobs.com/cmxrj264g03btbs92ewqp5ly7-nearshore-sector-full-stack-mobile-engineer-net-core-react-capacitor?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 17 |
 | FlexQ | [Contract Full-Stack Engineer (Electron, TypeScript)](https://www.remotefrontendjobs.com/cmxpmh2p806bgp8rmf0o2735x-contract-full-stack-engineer-electron-typescript?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $94k–$125k | Dec 16 |
 | ClassDojo | [Senior Software Engineer, Product Engineering (Full Stack)](https://www.remotefrontendjobs.com/cmxpe7jk203hcp8rmv04tfn1b-senior-software-engineer-product-engineering-full-stack?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $172k–$250k | Dec 16 |
 | CI&T | [Software Architect](https://www.remotefrontendjobs.com/cmxpdwnat03cpp8rmslru90i6-software-architect?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 15 |
@@ -30,16 +32,22 @@ Looking for a first job? See [remote junior and internship developer jobs](JUNIO
 | Jobgether | [Staff Software Engineer, Legal AI](https://www.remotefrontendjobs.com/cmx3h5f731n6ek96b1sbiq68y-staff-software-engineer-legal-ai?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $231k–$340k | Nov 30 |
 | Airbnb | [Senior Web Engineer, Profile & Community](https://www.remotefrontendjobs.com/cmx1ga76t1cumk96bwins2w96-senior-web-engineer-profile-community?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $195k–$220k | Nov 28 |
 | ProudZone | [Founding Engineer (Native Mobile & Full Stack)](https://www.remotefrontendjobs.com/cmx0m9p3912zkk96b4x21v82j-founding-engineer-native-mobile-full-stack?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Nov 28 |
-| Xperteez Technology | [Sr. Full-Stack Software Engineer \| Global, Remote - Contract](https://www.remotefrontendjobs.com/cmwzjorhf0y36k96b4izr9kdd-sr-full-stack-software-engineer-global-remote-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $104k–$208k | Nov 27 |
-| Double | [Engineering Manager (BR based only)](https://www.remotefrontendjobs.com/cmwzjosti0y3kk96b6vp7mynh-engineering-manager-br-based-only?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Nov 27 |
-| WerQ AI | [Fullstack Engineer](https://www.remotefrontendjobs.com/cmwzfeono0x7wk96bap1twdbs-fullstack-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $150k–$200k | Nov 27 |
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Backend (132)
+## Backend (136)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| micro1 | [Backend C#/.NET Developer](https://www.remotebackendjobs.com/cmxsu7nd3039djgf2ttgy0r3i-backend-cnet-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $125k–$229k | Dec 18 |
+| Natera | [Software Engineer III](https://www.remotebackendjobs.com/cmxspxfxk01g3jgf27sx6lyu2-software-engineer-iii?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 18 |
+| PayIt | [Associate Cloud Engineer](https://www.remotebackendjobs.com/cmxsd5vog0fgtbs92j4wa0b1e-associate-cloud-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Dec 18 |
+| Canonical | [Ubuntu Software Engineer](https://www.remotebackendjobs.com/cmxsd5put0fg0bs92kze8ha7i-ubuntu-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Dec 18 |
+| Instacart | [Senior Software Engineer - Core Retailer Experience](https://www.remotebackendjobs.com/cmxs8sftu0dsnbs925qp3my9f-senior-software-engineer-core-retailer-experience?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 17 |
+| Natera | [Senior Software Engineer](https://www.remotebackendjobs.com/cmxs4hyk40c4vbs92zdrkdmo5-senior-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 17 |
+| Leantechniques | [.NET Engineer](https://www.remotebackendjobs.com/cmxrwap2k08tibs921tvmo1th-net-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 17 |
+| Devoteam | [Nearshore Sector \| Full Stack & Mobile Engineer (.NET Core, React, Capacitor)](https://www.remotebackendjobs.com/cmxrj264g03btbs92ewqp5ly7-nearshore-sector-full-stack-mobile-engineer-net-core-react-capacitor?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 17 |
+| MUTT DATA | [#19 Data Engineer Semi Senior - AWS](https://www.remotebackendjobs.com/cmxsyibfp0520jgf26ohw2ycp-19-data-engineer-semi-senior-aws?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 17 |
 | CoinMarketCap | [Smart Contracts & Backend Engineer - Atlas](https://www.remotebackendjobs.com/cmxr22sgd0qikp8rmxyxe0fi9-smart-contracts-backend-engineer-atlas?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 17 |
 | Natera | [Senior LIMS Systems Engineer (contract)](https://www.remotebackendjobs.com/cmxqp23yt0lslp8rmoozfg2be-senior-lims-systems-engineer-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 16 |
 | OpenZeppelin | [Solutions Architect Lead, Open Source](https://www.remotebackendjobs.com/cmxqp23yt0lsmp8rm9hv11562-solutions-architect-lead-open-source?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 16 |
@@ -167,18 +175,15 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Xperteez Technology | [Rust Architect / Backend Developer, Remote - Contract](https://www.remotebackendjobs.com/cmx2aah4p1gxak96bf1ex2xqa-rust-architect-backend-developer-remote-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $104k–$146k | Nov 29 |
 | Anthropic | [Data Center Controls Engineer](https://www.remotebackendjobs.com/cmx1ga76u1cuxk96bvel8lydx-data-center-controls-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $320k–$405k | Nov 28 |
 | Airbnb | [Software Engineer, Payments](https://www.remotebackendjobs.com/cmx1ga76t1culk96bmguo7nnz-software-engineer-payments?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid | $162k–$186k | Nov 28 |
-| Xperteez Technology | [Software Engineer - Backend \| Global, Remote - Contract](https://www.remotebackendjobs.com/cmx0dozql11yrk96boihhykl7-software-engineer-backend-global-remote-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $104k–$208k | Nov 28 |
-| TuxCare | [C Developer Intern (remote work)](https://www.remotebackendjobs.com/cmx09flz511fgk96bytbkua30-c-developer-intern-remote-work?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | intern |  | Nov 28 |
-| Xperteez Technology | [Software Engineer \| Global, Remote - Contract](https://www.remotebackendjobs.com/cmx09flz511fhk96bm6n8ek5x-software-engineer-global-remote-contract?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $104k–$208k | Nov 28 |
-| Double | [Engineering Manager (BR based only)](https://www.remotebackendjobs.com/cmwzjosti0y3kk96b6vp7mynh-engineering-manager-br-based-only?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Nov 27 |
-| TuxCare | [Graduate Engineer (remote work)](https://www.remotebackendjobs.com/cmwzfeonm0x7dk96bbjx8a6c9-graduate-engineer-remote-work?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Nov 27 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Java (22)
+## Java (24)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Natera | [Software Engineer III](https://www.remotejavajobs.com/cmxspxfxk01g3jgf27sx6lyu2-software-engineer-iii?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 18 |
+| Natera | [Senior Software Engineer](https://www.remotejavajobs.com/cmxs4hyk40c4vbs92zdrkdmo5-senior-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 17 |
 | Coinbase | [Staff Software Engineer, Native Mobile (iOS/Android)](https://www.remotejavajobs.com/cmxqtccka0neup8rmr9wk96sb-staff-software-engineer-native-mobile-iosandroid?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 17 |
 | Boosta | [Middle UI/UX Designer (iOS/Android) \| Traffic7](https://www.remotejavajobs.com/cmxqc7wxv0grmp8rmxzaywixl-middle-uiux-designer-iosandroid-traffic7?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry |  | Dec 16 |
 | Coinbase | [Software Engineer (Prime Spot)](https://www.remotejavajobs.com/cmxpmh8cd06bnp8rmqf2ax64r-software-engineer-prime-spot?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 16 |
