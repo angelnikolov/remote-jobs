@@ -2,9 +2,9 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**113 jobs, updated December 29, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**90 jobs, updated December 29, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
-Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
+By country: [open to India](INDIA.md), [open to Brazil](BRAZIL.md). Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
 ## Frontend (16)
 
