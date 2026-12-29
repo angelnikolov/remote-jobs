@@ -2,14 +2,18 @@
 
 Entry-level and internship developer roles that are fully remote. Only about 3% of remote developer postings are junior, so they are collected here, newest first, with where each one hires.
 
-**250 jobs, updated December 26, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**248 jobs, updated December 29, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 Not junior? See [remote developer jobs open worldwide](README.md).
 
-## Frontend (58)
+## Frontend (59)
 
 | Company | Role | Open to | Level | Pay / year | Posted |
 |---|---|---|---|---|---|
+| Doctolib | [Software Engineering Intern - Fullstack (x/f/m) - Paris](https://www.remotefrontendjobs.com/cmy621kgx39lm10xp0qfzryz2-software-engineering-intern-fullstack-xfm-paris?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | France | intern | $9k | Dec 26 |
+| Charlie Health | [Software Engineer, Full Stack (Provider)](https://www.remotefrontendjobs.com/cmy5xrafm37on10xp61gens8c-software-engineer-full-stack-provider?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $140k–$185k | Dec 26 |
+| DealerSpace | [Software Engineer \| F&I (Java, Spring Boot e React)](https://www.remotefrontendjobs.com/cmy4ib4bv2eph10xphnqi3i3a-software-engineer-fi-java-spring-boot-e-react?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Brazil | entry |  | Dec 26 |
+| EX Squared LATAM | [Junior Full Stack Developer (.Net + Java + TypeScript)](https://www.remotefrontendjobs.com/cmy415sw726td10xpfk17b4ni-junior-full-stack-developer-net-java-typescript?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Costa Rica | entry |  | Dec 26 |
 | Prointegrate | [Full Stack Developer](https://www.remotefrontendjobs.com/cmy2q0k4v1kpt10xpsmjfv8sd-full-stack-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $135k–$250k | Dec 25 |
 | NotarPartner | [Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote](https://www.remotefrontendjobs.com/cmy1j552j10qb10xpt8l1nfe0-junior-product-engineer-mwd-ts-react-nextjs-ai-100-remote?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Germany | entry | $57k–$74k | Dec 24 |
 | Rezifi | [Junior Frontend Developer](https://www.remotefrontendjobs.com/cmxzv4qs40a5e10xpddjyqpa0-junior-frontend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $100k–$120k | Dec 23 |
@@ -65,9 +69,6 @@ Not junior? See [remote developer jobs open worldwide](README.md).
 | Mobomo | [Front End Engineer](https://www.remotefrontendjobs.com/cmxheoxmq02043skywntdbv6j-front-end-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 10 |
 | Edgewater Federal Solutions | [Full Stack Java Engineer (Spring & Angular)](https://www.remotefrontendjobs.com/cmxggekha15ty1lfb2wj5hj9a-full-stack-java-engineer-spring-angular?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 9 |
 | Pavago | [WordPress Developer](https://www.remotefrontendjobs.com/cmxheplug020x3skyly8305iv-wordpress-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Philippines | entry |  | Dec 9 |
-| IndieKidz | [Mandatory/Voluntary Internship(Unpaid): Full-Stack Developer(Agentic) for AI Saa](https://www.remotefrontendjobs.com/cmxefivgy0x8y1lfb4qsb1z1s-mandatoryvoluntary-internshipunpaid-full-stack-developeragentic-for-ai-saa?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Germany | intern |  | Dec 8 |
-| HALVIK | [Junior Full Stack Developer](https://www.remotefrontendjobs.com/cmxcenf1o0q341lfb7tcbioe5-junior-full-stack-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $100k–$110k | Dec 6 |
-| Melotech | [Full-Stack Developer, Music & Audio](https://www.remotefrontendjobs.com/cmxbt7avd0nsf1lfb283p6rzd-full-stack-developer-music-audio?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US, UK, Germany | entry |  | Dec 6 |
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
@@ -75,11 +76,32 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 
 | Company | Role | Open to | Level | Pay / year | Posted |
 |---|---|---|---|---|---|
+| Sun King | [Data Engineer](https://www.remotebackendjobs.com/cmy754tj23svt10xpj9xg6q3f-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | entry |  | Dec 28 |
+| Evio Pharmacy Solutions | [Associate AI Software Engineer](https://www.remotebackendjobs.com/cmy74lpyl3sq510xpi7wtlkuj-associate-ai-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $85k–$100k | Dec 28 |
+| Thumbtack | [Software Engineer, AI/ML Infrastructure](https://www.remotebackendjobs.com/cmy74mm953sqo10xp09p17oxc-software-engineer-aiml-infrastructure?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $145k–$188k | Dec 27 |
+| Nord Security | [DevOps Engineer \| Junior - Mid](https://www.remotebackendjobs.com/cmy70c8933qm110xps3omg2a0-devops-engineer-junior-mid?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Lithuania | entry |  | Dec 27 |
+| Devoteam | [Cloud Engineer Junior](https://www.remotebackendjobs.com/cmy6w21mn3oh010xp0e4i130a-cloud-engineer-junior?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Italy | entry |  | Dec 27 |
+| Tucows | [Analytics Engineer (dbt)](https://www.remotebackendjobs.com/cmy6rrqif3m8e10xpw00w7v2g-analytics-engineer-dbt?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Canada | entry | $57k–$64k | Dec 27 |
+| Munich Ventures | [RPA Engineer](https://www.remotebackendjobs.com/cmy5cbfsq2s9e10xpzbi0mfai-rpa-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Armenia | entry |  | Dec 27 |
+| Mercor | [Backend Engineer - AI Coding Agent](https://www.remotebackendjobs.com/cmy5cbfsq2s9g10xpd081e3od-backend-engineer-ai-coding-agent?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | North America, Europe, Latin America, Asia, Middle East, Africa, Oceania | entry | $177k | Dec 27 |
+| Sezzle | [Junior Software Engineer with Accounting Experience (LATAM)](https://www.remotebackendjobs.com/cmy53qra42ofo10xpt4d6a8mt-junior-software-engineer-with-accounting-experience-latam?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Latin America | entry | $18k–$48k | Dec 26 |
+| CAI | [DevOps Engineer - AI Platform Operations & Integration](https://www.remotebackendjobs.com/cmy4zggp92mij10xpo12cdfw2-devops-engineer-ai-platform-operations-integration?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | entry | $0k | Dec 26 |
+| iCore | [ASP.NET Developer](https://www.remotebackendjobs.com/cmy4zggp92mim10xpkd6e02la-aspnet-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | entry |  | Dec 26 |
+| AiDash | [Software Engineering Intern, Backend](https://www.remotebackendjobs.com/cmy66btle3c4510xpns42bez9-software-engineering-intern-backend?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | intern |  | Dec 26 |
+| Abnormal AI | [Enterprise Platform Engineer, EMEA](https://www.remotebackendjobs.com/cmy621kgx39ld10xp9y2tz6pk-enterprise-platform-engineer-emea?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Ireland | entry |  | Dec 26 |
+| Abnormal AI | [Enterprise Platform Engineer, EMEA](https://www.remotebackendjobs.com/cmy621kgx39li10xpdmqeo00n-enterprise-platform-engineer-emea?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | UK | entry |  | Dec 26 |
+| Doctolib | [Software Engineering Intern - Fullstack (x/f/m) - Paris](https://www.remotebackendjobs.com/cmy621kgx39lm10xp0qfzryz2-software-engineering-intern-fullstack-xfm-paris?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | France | intern | $9k | Dec 26 |
+| Charlie Health | [Software Engineer, Full Stack (Provider)](https://www.remotebackendjobs.com/cmy5xrafm37on10xp61gens8c-software-engineer-full-stack-provider?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $140k–$185k | Dec 26 |
+| DealerSpace | [Software Engineer \| F&I (Java, Spring Boot e React)](https://www.remotebackendjobs.com/cmy4ib4bv2eph10xphnqi3i3a-software-engineer-fi-java-spring-boot-e-react?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Brazil | entry |  | Dec 26 |
+| ShopBack | [Software Engineer Intern](https://www.remotebackendjobs.com/cmy4e0eah2cp910xpih03f2rf-software-engineer-intern?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | intern |  | Dec 26 |
+| EX Squared LATAM | [Junior Full Stack Developer (.Net + Java + TypeScript)](https://www.remotebackendjobs.com/cmy415sw726td10xpfk17b4ni-junior-full-stack-developer-net-java-typescript?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Costa Rica | entry |  | Dec 26 |
 | Spring EQ | [Software Engineer I](https://www.remotebackendjobs.com/cmy32vbf61qzi10xp1bnw2cub-software-engineer-i?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 25 |
+| CrowdStrike | [CrowdStrike Next-Gen SIEM Associate Consultant (Remote)](https://www.remotebackendjobs.com/cmy7d78pf3y7610xpa214o1as-crowdstrike-next-gen-siem-associate-consultant-remote?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US only | entry | $70k–$95k | Dec 25 |
 | Prointegrate | [Full Stack Developer](https://www.remotebackendjobs.com/cmy2q0k4v1kpt10xpsmjfv8sd-full-stack-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $135k–$250k | Dec 25 |
 | Softtek | [Desarrollador Java/Quarkus Junior](https://www.remotebackendjobs.com/cmy28v8sn1cgi10xptp03faa8-desarrollador-javaquarkus-junior?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Argentina | entry |  | Dec 24 |
 | Canonical | [C++/Rust Graphics and Windowing System Software Engineer - Mir](https://www.remotebackendjobs.com/cmy24k98a1agy10xp7s3bvjpl-crust-graphics-and-windowing-system-software-engineer-mir?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | EMEA, APAC | entry |  | Dec 24 |
 | Modern Treasury | [Software Engineer](https://www.remotebackendjobs.com/cmy209zzc18fq10xpvwfs2icd-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 24 |
+| CrowdStrike | [Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.remotebackendjobs.com/cmy6ewo0g3g8d10xprnw3bqi7-network-development-engineer-it-cloud-infrastructure-remote?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US only | entry | $85k–$120k | Dec 24 |
 | Altia | [60257 - Drupal DevSecOps Junior](https://www.remotebackendjobs.com/cmy1rpqlm14ml10xpy410rfp7-60257-drupal-devsecops-junior?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Belgium | entry | $58k | Dec 24 |
 | Lyft | [Data Scientist, Causal Inference - Lyft Go](https://www.remotebackendjobs.com/cmy32vtdq1r0p10xpmqvv0dh6-data-scientist-causal-inference-lyft-go?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $128k–$160k | Dec 24 |
 | Milltech | [Platform Engineer](https://www.remotebackendjobs.com/cmy1rpqlm14mn10xpfan5l12b-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | UK | entry | $87k–$101k | Dec 24 |
@@ -88,10 +110,14 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Deep DSG | [Data Engineer](https://www.remotebackendjobs.com/cmy1euuai0yq010xppzea1hig-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Ireland | entry |  | Dec 24 |
 | 360dialog | [Junior Software Engineer \| Remote](https://www.remotebackendjobs.com/cmy2lqh4b1in210xp56rcefyu-junior-software-engineer-remote?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Poland | entry | $38k–$77k | Dec 24 |
 | LightForce | [Data Scientist/ Data Engineer](https://www.remotebackendjobs.com/cmy2hg23z1ggb10xpbzzbf73c-data-scientist-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Not stated | entry |  | Dec 24 |
+| First Stop Health | [DevOps Engineer](https://www.remotebackendjobs.com/cmy3slk1x22th10xpjj9va6hw-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 24 |
 | Unisys | [Associate Systems Admin](https://www.remotebackendjobs.com/cmy24kal21ah210xpojp5y73d-associate-systems-admin?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US only | entry |  | Dec 23 |
 | Reflective | [Research Associate](https://www.remotebackendjobs.com/cmy3fqps01wwl10xp84980lbu-research-associate?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $72k–$108k | Dec 23 |
+| Dudek | [Business Operations Analyst I](https://www.remotebackendjobs.com/cmy53r2b32og310xpn347u0ub-business-operations-analyst-i?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $68k–$98k | Dec 23 |
 | deepset | [SRE Engineer](https://www.remotebackendjobs.com/cmy3bgf731uzh10xpmfujfdev-sre-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Germany | entry |  | Dec 23 |
 | Montreal \| Tecnologia e Inovação | [Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)](https://www.remotebackendjobs.com/cmy0gk6g60jph10xpxcr2ao9h-desenvolvedor-java-jnior-trainee-exclusiva-pcd?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Brazil | entry |  | Dec 23 |
+| CrowdStrike | [Associate Analyst, Falcon Complete (Remote, GBR)](https://www.remotebackendjobs.com/cmy4ibllf2eqd10xpxdscbzrs-associate-analyst-falcon-complete-remote-gbr?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | UK only | entry |  | Dec 23 |
+| GliaCell Technologies | [Junior Java Software Engineer](https://www.remotebackendjobs.com/cmy4ibllf2eqc10xpppg8qrgp-junior-java-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US only | entry | $50k–$120k | Dec 23 |
 | Miratech | [Junior AI Automation Engineer](https://www.remotebackendjobs.com/cmy04aimy0e2210xpitlw55zp-junior-ai-automation-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US, Canada | entry |  | Dec 23 |
 | Vetta Tecnologia | [Analista DevOps Junior](https://www.remotebackendjobs.com/cmxzv4qs30a5110xpsly572t3-analista-devops-junior?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Brazil | entry |  | Dec 23 |
 | Elliott Davis | [Associate Data Engineer](https://www.remotebackendjobs.com/cmxzv4qs30a5510xpjc9id7w7-associate-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 23 |
@@ -104,8 +130,10 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | CrowdStrike | [Implementation Engineer - Identity Threat Detection & Response (Remote, IND)](https://www.remotebackendjobs.com/cmy169owr0uy310xp4xv4dqas-implementation-engineer-identity-threat-detection-response-remote-ind?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Asia | entry |  | Dec 23 |
 | Milltech | [Junior Platform Engineer](https://www.remotebackendjobs.com/cmy04706u0e1k10xp4gps3d0y-junior-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | UK only | entry | $45k–$55k | Dec 23 |
 | Milltech | [Platform Engineer](https://www.remotebackendjobs.com/cmy04706u0e1j10xp7h3u9eqf-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | UK only | entry | $65k–$75k | Dec 23 |
+| Unisys | [Systems Engineer - Incident Response Support Team (OVERNIGHT SHIFT)](https://www.remotebackendjobs.com/cmy4166qp26u110xpil0col61-systems-engineer-incident-response-support-team-overnight-shift?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US only | entry |  | Dec 22 |
 | WINT | [Full-Stack Data Engineer & Analytics Specialist](https://www.remotebackendjobs.com/cmxzdzezr02o810xpukrrjj57-full-stack-data-engineer-analytics-specialist?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $110k–$130k | Dec 22 |
 | TexAu | [Backend Developer](https://www.remotebackendjobs.com/cmxzdzezr02og10xp03y4yc1a-backend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | entry |  | Dec 22 |
+| Unisys | [System Engineer - Incident Response Support Team](https://www.remotebackendjobs.com/cmy3k19ix1z0d10xp7qzw9rr6-system-engineer-incident-response-support-team?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US only | entry |  | Dec 22 |
 | Suntech Innovation | [Junior Backend Engineer (Java), Clio](https://www.remotebackendjobs.com/cmxz9oz0k00v910xpw973z4tl-junior-backend-engineer-java-clio?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Ukraine | entry |  | Dec 22 |
 | Emprise Bank | [Software Engineer](https://www.remotebackendjobs.com/cmxz9oz0k00vb10xp55lh6squ-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 22 |
 | Clera | [Data Engineer](https://www.remotebackendjobs.com/cmxz5qcpn2ylujgf2wj0ax804-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US only | entry | $150k | Dec 22 |
@@ -198,42 +226,18 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Businessolver | [Software Engineering Internship - Java (Work-from-Home)](https://www.remotebackendjobs.com/cmxp134s908fmsc5ms3v1y7io-software-engineering-internship-java-work-from-home?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | intern | $48k | Dec 15 |
 | Oak Ridge National Laboratory | [Windows Systems Engineer - Classified Environment](https://www.remotebackendjobs.com/cmxrrn3xf06w2bs92ivs9ydoq-windows-systems-engineer-classified-environment?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 15 |
 | Snyk | [Platform Engineer](https://www.remotebackendjobs.com/cmxox6qww06gisc5mrozkjr57-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | UK | entry |  | Dec 15 |
-| Akamai Technologies | [Software Engineer](https://www.remotebackendjobs.com/cmxowr22106c1sc5mjgolroc7-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $76k–$136k | Dec 15 |
-| Miratech | [Junior DevOps Engineer](https://www.remotebackendjobs.com/cmxot2s2904upsc5m4vkc38zz-junior-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | entry |  | Dec 15 |
-| SIGL:IO | [Backend Engineer](https://www.remotebackendjobs.com/cmxosgtcf04p8sc5mm7a6m9ex-backend-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Poland | entry |  | Dec 15 |
-| Pavago | [Full-Stack Developer](https://www.remotebackendjobs.com/cmxpzcqif0bo9p8rmn4l5apmy-full-stack-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | South Africa | entry |  | Dec 15 |
-| Nimber | [Junior DevOps](https://www.remotebackendjobs.com/cmxojw5xs01i7sc5m8qd0zu9s-junior-devops?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Portugal | entry |  | Dec 15 |
-| Amgen | [Associate IS Prog Analyst](https://www.remotebackendjobs.com/cmxr68hd50sdmp8rm61hakuxo-associate-is-prog-analyst?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | entry |  | Dec 15 |
-| Eide Bailly LLP | [Cloud Engineer](https://www.remotebackendjobs.com/cmxo7155t07nkv0jc51hugfil-cloud-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $85k–$115k | Dec 15 |
-| Amplitude | [Software Engineer I, Session Replay - Infrastructure](https://www.remotebackendjobs.com/cmxqtcdck0nf5p8rmvruzbkjy-software-engineer-i-session-replay-infrastructure?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Canada | entry | $2k | Dec 15 |
-| Amplitude | [Software Engineer I, Session Replay](https://www.remotebackendjobs.com/cmxqtcdcj0nf4p8rm8heyzx05-software-engineer-i-session-replay?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Canada | entry | $2k | Dec 15 |
-| Veeva Systems | [Associate DevOps Engineer](https://www.remotebackendjobs.com/cmxnlloo707zphkn9tfqavhol-associate-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $65k–$90k | Dec 14 |
-| Binance | [Backend (Java) Engineer - 1 Year Contract (Fully Remote)](https://www.remotebackendjobs.com/cmxnharmk06b4hkn91y27hm4n-backend-java-engineer-1-year-contract-fully-remote?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Brazil | entry |  | Dec 14 |
-| Alegra | [Cloud Engineer Jr/Mid (IA First)](https://www.remotebackendjobs.com/cmxn4g8i800qruvv9sgyw1ss4-cloud-engineer-jrmid-ia-first?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Latin America | entry |  | Dec 14 |
-| Jobgether | [Full Stack Developer (Angular / .NET)](https://www.remotebackendjobs.com/cmxmvw326087ge0mv7uwbyy1d-full-stack-developer-angular-net?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Germany | entry |  | Dec 14 |
-| Jobgether | [Full Stack Developer (Angular / .NET)](https://www.remotebackendjobs.com/cmxmvw326087he0mviwy4egob-full-stack-developer-angular-net?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Switzerland | entry |  | Dec 14 |
-| Blueprint Technologies | [Data Engineer](https://www.remotebackendjobs.com/cmxmnx83s04sue0mvdd6n63mq-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $80k | Dec 14 |
-| Frank Darling | [Software Engineer, Business Systems & Integrations](https://www.remotebackendjobs.com/cmxmj0vjp0382e0mv6jzeyagw-software-engineer-business-systems-integrations?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $75k–$85k | Dec 13 |
-| Justworks | [Associate GTM Engineer](https://www.remotebackendjobs.com/cmxnu6spp035hv0jcf2u5tjw1-associate-gtm-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $98k–$122k | Dec 13 |
-| Justworks | [Software Engineer, Solutions Engineering](https://www.remotebackendjobs.com/cmxnu6spo0353v0jcynyhnclo-software-engineer-solutions-engineering?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $131k–$169k | Dec 13 |
-| Holiday World | [AI Engineer Internship (UNPAID)](https://www.remotebackendjobs.com/cmxmeqd2g01dce0mv5u1abtj5-ai-engineer-internship-unpaid?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | intern |  | Dec 13 |
-| Global Channel Management | [Remote Infrastructure Engineer Junior](https://www.remotebackendjobs.com/cmxmeqd2g01die0mvg4g54iou-remote-infrastructure-engineer-junior?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 13 |
-| Yacoub Real Estate/Developers | [Desarrollador Fullstack Jr/Ssr](https://www.remotebackendjobs.com/cmxm1vgyd1b9jvworah8kzytl-desarrollador-fullstack-jrssr?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Argentina | entry |  | Dec 13 |
-| XproLabs | [Developer](https://www.remotebackendjobs.com/cmxlxle1f19jrvworlb93ofkw-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Pakistan | entry |  | Dec 13 |
-| Visor.ai | [Product Engineer](https://www.remotebackendjobs.com/cmxlp0koq1680vwor45b70ebf-product-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Portugal | entry |  | Dec 13 |
-| AZ Tecnologia em Gestão | [Desenvolvedor(a) Fullstack Júnior (Exclusiva para pessoas com deficiência)](https://www.remotebackendjobs.com/cmxlkqbyj14mkvwor138ijuon-desenvolvedora-fullstack-jnior-exclusiva-para-pessoas-com-deficincia?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Brazil | entry |  | Dec 13 |
-| Prosegur | [Backend Engineer Junior](https://www.remotebackendjobs.com/cmxlgfqkx131cvwor4tf3achl-backend-engineer-junior?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Chile | entry |  | Dec 13 |
-| Prosegur | [Ingeniero Backend Junior](https://www.remotebackendjobs.com/cmxlc5ft90xiqvworvvzzwz0z-ingeniero-backend-junior?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Chile | entry |  | Dec 13 |
-| Coinbase | [Security Engineer, Infrastructure](https://www.remotebackendjobs.com/cmxlgg6x3132pvworn17gx9z1-security-engineer-infrastructure?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | entry | $179k | Dec 12 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Java (42)
+## Java (39)
 
 | Company | Role | Open to | Level | Pay / year | Posted |
 |---|---|---|---|---|---|
+| DealerSpace | [Software Engineer \| F&I (Java, Spring Boot e React)](https://www.remotejavajobs.com/cmy4ib4bv2eph10xphnqi3i3a-software-engineer-fi-java-spring-boot-e-react?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Brazil | entry |  | Dec 26 |
+| EX Squared LATAM | [Junior Full Stack Developer (.Net + Java + TypeScript)](https://www.remotejavajobs.com/cmy415sw726td10xpfk17b4ni-junior-full-stack-developer-net-java-typescript?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Costa Rica | entry |  | Dec 26 |
 | Softtek | [Desarrollador Java/Quarkus Junior](https://www.remotejavajobs.com/cmy28v8sn1cgi10xptp03faa8-desarrollador-javaquarkus-junior?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Argentina | entry |  | Dec 24 |
 | Montreal \| Tecnologia e Inovação | [Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)](https://www.remotejavajobs.com/cmy0gk6g60jph10xpxcr2ao9h-desenvolvedor-java-jnior-trainee-exclusiva-pcd?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Brazil | entry |  | Dec 23 |
+| GliaCell Technologies | [Junior Java Software Engineer](https://www.remotejavajobs.com/cmy4ibllf2eqc10xpppg8qrgp-junior-java-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US only | entry | $50k–$120k | Dec 23 |
 | Suntech Innovation | [Junior Backend Engineer (Java), Clio](https://www.remotejavajobs.com/cmxz9oz0k00v910xpw973z4tl-junior-backend-engineer-java-clio?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Ukraine | entry |  | Dec 22 |
 | T-Rex Solutions | [Junior Java Developer](https://www.remotejavajobs.com/cmxz16hhf2wi7jgf2s4bphg6e-junior-java-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US only | entry | $65k–$87k | Dec 21 |
 | Udacity | [Tutor (External Contractor) - Android Developer with Kotlin Fundamentals Nanodegree](https://www.remotejavajobs.com/cmxxhgog927axjgf2hmcl1g79-tutor-external-contractor-android-developer-with-kotlin-fundamentals-nanodegree?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Not stated | entry |  | Dec 21 |
@@ -268,12 +272,6 @@ More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=gi
 | University of Manchester | [KTP Associate - AI & Optimisation Research Engineer (Logistics)](https://www.remotejavajobs.com/cmxki5ork0mfvvworskczrmn2-ktp-associate-ai-optimisation-research-engineer-logistics?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | UK | entry |  | Dec 10 |
 | Helpware | [Junior / Middle Software Engineers (Java)](https://www.remotejavajobs.com/cmxhauu8200su3skyhw93xd36-junior-middle-software-engineers-java?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Netherlands | entry |  | Dec 10 |
 | Edgewater Federal Solutions | [Full Stack Java Engineer (Spring & Angular)](https://www.remotejavajobs.com/cmxggekha15ty1lfb2wj5hj9a-full-stack-java-engineer-spring-angular?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 9 |
-| Graham Technologies | [Associate Appian Developer](https://www.remotejavajobs.com/cmxeb8j8h0wv31lfbfl2cma68-associate-appian-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 8 |
-| Itransition | [Java Middle Developer](https://www.remotejavajobs.com/cmxeb83690wus1lfb3a7sbire-java-middle-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry |  | Dec 7 |
-| Jobgether | [Coding Expert, AI Trainer](https://www.remotejavajobs.com/cmxd036t30rv11lfbn30eun35-coding-expert-ai-trainer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Brazil | entry | $208k | Dec 7 |
-| TOPMIND | [Desenvolvedor Java - Junior](https://www.remotejavajobs.com/cmxc62ugh0pds1lfbj0ya10tp-desenvolvedor-java-junior?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Brazil | entry | $9k | Dec 6 |
-| Dexcom | [SW Development Engineer 1](https://www.remotejavajobs.com/cmxbt7tsq0ntl1lfbvhxehgir-sw-development-engineer-1?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $68k–$114k | Dec 6 |
-| General Dynamics Information Technology | [Software Developer – Enterprise Microservices and API Systems](https://www.remotejavajobs.com/cmxbc2j470jxn1lfbmpgklylq-software-developer-enterprise-microservices-and-api-systems?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | US | entry | $73k–$99k | Dec 6 |
 
 More on [remotejavajobs.com](https://www.remotejavajobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
