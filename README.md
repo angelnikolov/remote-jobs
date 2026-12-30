@@ -2,14 +2,15 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**90 jobs, updated December 29, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**90 jobs, updated December 30, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 By country: [open to India](INDIA.md), [open to Brazil](BRAZIL.md). Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
-## Frontend (16)
+## Frontend (17)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Yestonite | [Frontend Developer](https://www.remotefrontendjobs.com/cmy7ymezy498z10xpsaii66ov-frontend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 28 |
 | Leantechniques | [Angular Engineer](https://www.remotefrontendjobs.com/cmxyxctrm2uajjgf29iyhgboy-angular-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 22 |
 | Sofueled | [Front End Developer \| Remote](https://www.remotefrontendjobs.com/cmxysjr5q2s6ujgf2xl3jmyvs-front-end-developer-remote?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 22 |
 | Answerrocket | [Principal AI & Data Engineer](https://www.remotefrontendjobs.com/cmxvgj0kh1ayujgf211iwkr9z-principal-ai-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | principal |  | Dec 20 |
@@ -29,10 +30,14 @@ By country: [open to India](INDIA.md), [open to Brazil](BRAZIL.md). Looking for 
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Backend (80)
+## Backend (79)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Yestonite | [Backend Developer](https://www.remotebackendjobs.com/cmy7ymezy499010xpjzw2c5ga-backend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 28 |
+| Oowlish | [Senior SDET (Java & Selenium)](https://www.remotebackendjobs.com/cmy7ucoq8478e10xp2hf7s2p9-senior-sdet-java-selenium?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 28 |
+| G2i | [Quantum Computing Expert - AI Research Project](https://www.remotebackendjobs.com/cmy7ucoq8478f10xptg0tjhgs-quantum-computing-expert-ai-research-project?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 28 |
+| Kiss My Apps | [Senior/Staff Payment Backend Engineer (AI-first)](https://www.remotebackendjobs.com/cmy7hhf7k40r010xp2oxp1n2s-seniorstaff-payment-backend-engineer-ai-first?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 28 |
 | Everything | [DevOps Engineer](https://www.remotebackendjobs.com/cmy4zggp82mig10xptlxie0yx-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $100k | Dec 26 |
 | micro1 | [Rust Architect / Backend Developer](https://www.remotebackendjobs.com/cmy5glx9z2zxq10xpmtgpz9uy-rust-architect-backend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $104k–$146k | Dec 24 |
 | DigitalOcean | [Senior Engineer II, Virtualization](https://www.remotebackendjobs.com/cmy0p54x00nes10xp9ddjaurx-senior-engineer-ii-virtualization?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 23 |
@@ -108,11 +113,6 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Ensono | [Manager, AI Ops & Platform Engineering](https://www.remotebackendjobs.com/cmxggenxb15ua1lfbf8sqq7o5-manager-ai-ops-platform-engineering?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Dec 9 |
 | Doma | [Senior Platform Engineer](https://www.remotebackendjobs.com/cmxggenxc15uc1lfbm7z1fol1-senior-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
 | Reddit | [Sr. Machine Learning Engineer](https://www.remotebackendjobs.com/cmxggenxc15ud1lfb3hgmb9f1-sr-machine-learning-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
-| Jobgether | [Software Engineer 3, Search Backend](https://www.remotebackendjobs.com/cmxg7txy114v11lfb6g352rg3-software-engineer-3-search-backend?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
-| Jobgether | [AI Workflow Automation Specialist](https://www.remotebackendjobs.com/cmxfz9e0c13wp1lfbr4fwzy3s-ai-workflow-automation-specialist?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid | $35k–$44k | Dec 9 |
-| Sezzle | [Senior Software Engineer (Mexico)](https://www.remotebackendjobs.com/cmxh64yep18m31lfbu4bz90nz-senior-software-engineer-mexico?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $60k–$114k | Dec 9 |
-| Jobgether | [Senior Backend Engineer, Billing, and Data](https://www.remotebackendjobs.com/cmxfqohfa13081lfb0ijdv1ly-senior-backend-engineer-billing-and-data?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior | $36k–$41k | Dec 9 |
-| Make | [Backend Engineer](https://www.remotebackendjobs.com/cmxgt9th017dv1lfb4791m0lx-backend-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 8 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
@@ -120,6 +120,7 @@ More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=gi
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| Oowlish | [Senior SDET (Java & Selenium)](https://www.remotejavajobs.com/cmy7ucoq8478e10xp2hf7s2p9-senior-sdet-java-selenium?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 28 |
 | Twilio | [Software Engineer (L3)](https://www.remotejavajobs.com/cmxzmk88g064n10xpu9o4s3fd-software-engineer-l3?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 23 |
 | Natera | [Software Engineer III](https://www.remotejavajobs.com/cmxspxfxk01g3jgf27sx6lyu2-software-engineer-iii?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 18 |
 | Natera | [Senior Software Engineer](https://www.remotejavajobs.com/cmxs4hyk40c4vbs92zdrkdmo5-senior-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 17 |
@@ -136,7 +137,6 @@ More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=gi
 | Hivex | [Java developer](https://www.remotejavajobs.com/cmxhvu6rf05e46f117di6jmpt-java-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
 | TensorPass | [Android Engineer](https://www.remotejavajobs.com/cmxgt9bhs17d11lfblip9rx79-android-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 9 |
 | Reddit | [Sr. Machine Learning Engineer](https://www.remotejavajobs.com/cmxggenxc15ud1lfb3hgmb9f1-sr-machine-learning-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
-| Jobgether | [Software Engineer 3, Search Backend](https://www.remotejavajobs.com/cmxg7txy114v11lfb6g352rg3-software-engineer-3-search-backend?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
 
 More on [remotejavajobs.com](https://www.remotejavajobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
