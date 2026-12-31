@@ -2,7 +2,7 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**90 jobs, updated December 30, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**76 jobs, updated December 31, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 By country: [open to India](INDIA.md), [open to Brazil](BRAZIL.md). Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
@@ -30,7 +30,7 @@ By country: [open to India](INDIA.md), [open to Brazil](BRAZIL.md). Looking for 
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Backend (79)
+## Backend (66)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
@@ -100,23 +100,10 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Hivex | [Full-Stack Developer (Angular/Django)](https://www.remotebackendjobs.com/cmxhvu6rf05e66f11s4jz1bh9-full-stack-developer-angulardjango?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
 | Hivex | [DevOps](https://www.remotebackendjobs.com/cmxhvu6rf05e56f11mypa8i9t-devops?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
 | Jobgether | [PHP Developer](https://www.remotebackendjobs.com/cmxhrk5q603uj6f11rmvtrg33-php-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
-| Highmetric | [CONTRACTOR: Zendesk Integration Specialist](https://www.remotebackendjobs.com/cmxh64lmi18lo1lfbk2rmyxk0-contractor-zendesk-integration-specialist?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 10 |
-| Mozilla | [Senior Machine Learning Engineer](https://www.remotebackendjobs.com/cmxh1uf4917sb1lfbuf5c41mw-senior-machine-learning-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 10 |
-| Dropbox | [Staff Backend Product Software Engineer, Tigris Agent Cloud](https://www.remotebackendjobs.com/cmxgtbjzb17fi1lfbonz5bqr4-staff-backend-product-software-engineer-tigris-agent-cloud?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $248k–$336k | Dec 9 |
-| TensorPass | [Platform Engineer](https://www.remotebackendjobs.com/cmxgt9bhs17cz1lfbpz399iaw-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 9 |
-| Dropbox | [Staff Infrastructure Software Engineer, Tigris Agent Cloud](https://www.remotebackendjobs.com/cmxgkqtdc16hu1lfb9oeo5f6q-staff-infrastructure-software-engineer-tigris-agent-cloud?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $248k–$336k | Dec 9 |
-| Anthropic | [Staff / Senior Data Center Security Engineer](https://www.remotebackendjobs.com/cmxh64yep18m51lfbyppzhd89-staff-senior-data-center-security-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $320k–$405k | Dec 9 |
-| Anthropic | [Staff+ Application Security Engineer](https://www.remotebackendjobs.com/cmxh64yep18m61lfb95hcx6ea-staff-application-security-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff | $320k–$485k | Dec 9 |
-| JFrog | [Vice Presentation of Professional Services](https://www.remotebackendjobs.com/cmxh64yep18m71lfb3p1l88w2-vice-presentation-of-professional-services?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  | $290k–$315k | Dec 9 |
-| GitLab | [Engineering Manager, Switchboard](https://www.remotebackendjobs.com/cmxh64yeo18m11lfbk7hcpzt7-engineering-manager-switchboard?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Dec 9 |
-| Grafana Labs | [AI Staff Application Security Engineer \| Ireland \| Remote](https://www.remotebackendjobs.com/cmxh64yep18m91lfbgtvfaf4p-ai-staff-application-security-engineer-ireland-remote?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 9 |
-| Ensono | [Manager, AI Ops & Platform Engineering](https://www.remotebackendjobs.com/cmxggenxb15ua1lfbf8sqq7o5-manager-ai-ops-platform-engineering?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Dec 9 |
-| Doma | [Senior Platform Engineer](https://www.remotebackendjobs.com/cmxggenxc15uc1lfbm7z1fol1-senior-platform-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
-| Reddit | [Sr. Machine Learning Engineer](https://www.remotebackendjobs.com/cmxggenxc15ud1lfb3hgmb9f1-sr-machine-learning-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Java (17)
+## Java (15)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
@@ -135,8 +122,6 @@ More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=gi
 | Juakali | [Senior DevOps Engineer](https://www.remotejavajobs.com/cmxilk2rs0egq6f11ck9ti6k0-senior-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 11 |
 | Toast | [Staff Software Engineer](https://www.remotejavajobs.com/cmxi04ovf070e6f11ks0rzz1r-staff-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 10 |
 | Hivex | [Java developer](https://www.remotejavajobs.com/cmxhvu6rf05e46f117di6jmpt-java-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
-| TensorPass | [Android Engineer](https://www.remotejavajobs.com/cmxgt9bhs17d11lfblip9rx79-android-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 9 |
-| Reddit | [Sr. Machine Learning Engineer](https://www.remotejavajobs.com/cmxggenxc15ud1lfb3hgmb9f1-sr-machine-learning-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 9 |
 
 More on [remotejavajobs.com](https://www.remotejavajobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
