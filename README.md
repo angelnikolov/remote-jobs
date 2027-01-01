@@ -2,11 +2,11 @@
 
 Most "remote" developer jobs only hire in one country. This list is the ones that say they hire anywhere: frontend, backend and Java roles tagged worldwide, newest first.
 
-**76 jobs, updated December 31, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**70 jobs, updated January 1, 2027.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 By country: [open to India](INDIA.md), [open to Brazil](BRAZIL.md). Looking for a first job? See [remote junior and internship developer jobs](JUNIOR.md).
 
-## Frontend (17)
+## Frontend (15)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
@@ -25,15 +25,16 @@ By country: [open to India](INDIA.md), [open to Brazil](BRAZIL.md). Looking for 
 | Jobgether | [AEM Frontend Developer (cockpit)](https://www.remotefrontendjobs.com/cmxo71dev07o4v0jc59akjq9y-aem-frontend-developer-cockpit?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 15 |
 | micro1 | [Frontend Engineer](https://www.remotefrontendjobs.com/cmxjfkc7e08dtvworspnyklop-frontend-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $135k–$250k | Dec 11 |
 | micro1 | [Full Stack Developer](https://www.remotefrontendjobs.com/cmxjfkc7e08dvvwordvsyz06m-full-stack-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $135k–$250k | Dec 11 |
-| Hivex | [Full-Stack Developer (Angular/Django)](https://www.remotefrontendjobs.com/cmxhvu6rf05e66f11s4jz1bh9-full-stack-developer-angulardjango?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
-| Hivex | [Middle React Developer](https://www.remotefrontendjobs.com/cmxhvu6rg05eg6f11sndu6utx-middle-react-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Backend (66)
+## Backend (61)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
+| G2i | [Machine Design Engineer, SolidWorks (AI Task Creation)](https://www.remotebackendjobs.com/cmyati45000yavwjgjiy4qcd4-machine-design-engineer-solidworks-ai-task-creation?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 30 |
+| G2i | [Parametric CAD Engineer, CadQuery and FreeCAD (AI Task Creation)](https://www.remotebackendjobs.com/cmyati45000y9vwjg1qft5625-parametric-cad-engineer-cadquery-and-freecad-ai-task-creation?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 30 |
+| Prolific | [DevEx Engineering Manager](https://www.remotebackendjobs.com/cmya3sird5d3m10xpwv2s3fl8-devex-engineering-manager?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | manager |  | Dec 30 |
 | Yestonite | [Backend Developer](https://www.remotebackendjobs.com/cmy7ymezy499010xpjzw2c5ga-backend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 28 |
 | Oowlish | [Senior SDET (Java & Selenium)](https://www.remotebackendjobs.com/cmy7ucoq8478e10xp2hf7s2p9-senior-sdet-java-selenium?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 28 |
 | G2i | [Quantum Computing Expert - AI Research Project](https://www.remotebackendjobs.com/cmy7ucoq8478f10xptg0tjhgs-quantum-computing-expert-ai-research-project?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 28 |
@@ -92,18 +93,10 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | micro1 | [Backend Engineer](https://www.remotebackendjobs.com/cmxjfkc7e08duvwor6vdtc8zu-backend-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | entry | $135k–$250k | Dec 11 |
 | Chess.com | [Software Engineer, ChessKid](https://www.remotebackendjobs.com/cmxmf948501qve0mvx22182su-software-engineer-chesskid?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 11 |
 | HYPR | [Senior Software Engineer - AgentPass](https://www.remotebackendjobs.com/cmxj6ztfv05c9vwor4nkg4z64-senior-software-engineer-agentpass?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 11 |
-| Cyberhaven | [Senior/Staff Software Engineer - Endpoint Inspector](https://www.remotebackendjobs.com/cmxiu4oy000lcvwortbwgzvsn-seniorstaff-software-engineer-endpoint-inspector?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 11 |
-| Juakali | [Senior DevOps Engineer](https://www.remotebackendjobs.com/cmxilk2rs0egq6f11ck9ti6k0-senior-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 11 |
-| ElevenLabs | [Internal Developer Experience Engineer](https://www.remotebackendjobs.com/cmxi4f1d308hw6f11ut9x8qhe-internal-developer-experience-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 10 |
-| Toast | [Staff Software Engineer](https://www.remotebackendjobs.com/cmxi04ovf070e6f11ks0rzz1r-staff-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 10 |
-| Hivex | [Java developer](https://www.remotebackendjobs.com/cmxhvu6rf05e46f117di6jmpt-java-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
-| Hivex | [Full-Stack Developer (Angular/Django)](https://www.remotebackendjobs.com/cmxhvu6rf05e66f11s4jz1bh9-full-stack-developer-angulardjango?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
-| Hivex | [DevOps](https://www.remotebackendjobs.com/cmxhvu6rf05e56f11mypa8i9t-devops?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
-| Jobgether | [PHP Developer](https://www.remotebackendjobs.com/cmxhrk5q603uj6f11rmvtrg33-php-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Java (15)
+## Java (12)
 
 | Company | Role | Level | Pay / year | Posted |
 |---|---|---|---|---|
@@ -119,9 +112,6 @@ More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=gi
 | Twilio | [Machine Learning Engineer L2](https://www.remotejavajobs.com/cmxkqpz5o0ppsvwormgc40rj1-machine-learning-engineer-l2?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) |  |  | Dec 12 |
 | Twilio | [Software Engineer (L2)](https://www.remotejavajobs.com/cmxkqpz5o0pprvworvimmwfly-software-engineer-l2?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 12 |
 | HYPR | [Senior Software Engineer - AgentPass](https://www.remotejavajobs.com/cmxj6ztfv05c9vwor4nkg4z64-senior-software-engineer-agentpass?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 11 |
-| Juakali | [Senior DevOps Engineer](https://www.remotejavajobs.com/cmxilk2rs0egq6f11ck9ti6k0-senior-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | senior |  | Dec 11 |
-| Toast | [Staff Software Engineer](https://www.remotejavajobs.com/cmxi04ovf070e6f11ks0rzz1r-staff-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | staff |  | Dec 10 |
-| Hivex | [Java developer](https://www.remotejavajobs.com/cmxhvu6rf05e46f117di6jmpt-java-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | mid |  | Dec 10 |
 
 More on [remotejavajobs.com](https://www.remotejavajobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 

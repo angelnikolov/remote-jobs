@@ -2,16 +2,20 @@
 
 Fully remote frontend, backend and Java roles you can apply to from India: postings that name India or a region that includes it (such as Asia or APAC), plus the ones open worldwide. Newest first, up to 150 per section.
 
-**227 jobs, updated December 31, 2026.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
+**219 jobs, updated January 1, 2027.** Rebuilt regularly from live postings; jobs older than three weeks drop off.
 
 See also: [jobs open to Brazil](BRAZIL.md), [jobs open worldwide](README.md), [junior and internship jobs](JUNIOR.md).
 
-## Frontend (65)
+## Frontend (63)
 
 | Company | Role | Open to | Level | Pay / year | Posted |
 |---|---|---|---|---|---|
+| Resourceful Talent Group | [Senior Front-End Developer](https://www.remotefrontendjobs.com/cmyagn5ky5jh910xpm3lkkwo7-senior-front-end-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Europe, Asia | senior |  | Dec 30 |
 | Rezifi | [Frontend Engineer](https://www.remotefrontendjobs.com/cmy99s4rq4y8r10xp8f7dwf2d-frontend-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  | $21k–$31k | Dec 29 |
 | Rezifi | [Junior React Developer](https://www.remotefrontendjobs.com/cmy99s4rq4y8s10xp7lggu7vx-junior-react-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | entry | $8k–$10k | Dec 29 |
+| Eurofins | [Lead Engineer (.Net + Angular)](https://www.remotefrontendjobs.com/cmya83aqn5f8a10xp7cw1hmf3-lead-engineer-net-angular?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
+| Eurofins | [Fullstack Lead (.Net + Angular)](https://www.remotefrontendjobs.com/cmya83aqn5f8b10xpbanjdwxw-fullstack-lead-net-angular?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
+| Eurofins | [Lead Developer (.Net + Angular)](https://www.remotefrontendjobs.com/cmya83aqn5f8d10xp9vrhujar-lead-developer-net-angular?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
 | Rezifi | [Full Stack Developer Fresher](https://www.remotefrontendjobs.com/cmy8ocguv4me010xpnixu7kg4-full-stack-developer-fresher?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  | $8k–$10k | Dec 29 |
 | Rezifi | [Full Stack Node.js Developer](https://www.remotefrontendjobs.com/cmy8ocguv4me410xpdxsarfrw-full-stack-nodejs-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  | $21k–$31k | Dec 29 |
 | Yestonite | [Frontend Developer](https://www.remotefrontendjobs.com/cmy7ymezy498z10xpsaii66ov-frontend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide |  |  | Dec 28 |
@@ -69,12 +73,6 @@ See also: [jobs open to Brazil](BRAZIL.md), [jobs open worldwide](README.md), [j
 | Mrsool | [Software Development Engineer - II (React Native)](https://www.remotefrontendjobs.com/cmxk0zvs00g8nvwor73kmd2zu-software-development-engineer-ii-react-native?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | mid |  | Dec 12 |
 | micro1 | [Frontend Engineer](https://www.remotefrontendjobs.com/cmxjfkc7e08dtvworspnyklop-frontend-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | entry | $135k–$250k | Dec 11 |
 | micro1 | [Full Stack Developer](https://www.remotefrontendjobs.com/cmxjfkc7e08dvvwordvsyz06m-full-stack-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | entry | $135k–$250k | Dec 11 |
-| RemotePeople | [Full Stack Engineer (China)](https://www.remotefrontendjobs.com/cmxilk2rr0egc6f11nce622vj-full-stack-engineer-china?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | North America, Europe, Asia, Oceania |  |  | Dec 11 |
-| Jobgether | [Senior JavaScript Engineer](https://www.remotefrontendjobs.com/cmxih9tmb0coo6f117ug1wewh-senior-javascript-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 11 |
-| BigBinary | [React Native Engineer](https://www.remotefrontendjobs.com/cmxih9qb20coc6f11oqtupa6a-react-native-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | entry |  | Dec 11 |
-| Sprinto | [Full-Stack Engineer](https://www.remotefrontendjobs.com/cmxkv0g650rfdvworcy587sy3-full-stack-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | entry |  | Dec 10 |
-| Hivex | [Full-Stack Developer (Angular/Django)](https://www.remotefrontendjobs.com/cmxhvu6rf05e66f11s4jz1bh9-full-stack-developer-angulardjango?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | mid |  | Dec 10 |
-| Hivex | [Middle React Developer](https://www.remotefrontendjobs.com/cmxhvu6rg05eg6f11sndu6utx-middle-react-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | mid |  | Dec 10 |
 
 More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
@@ -82,7 +80,24 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 
 | Company | Role | Open to | Level | Pay / year | Posted |
 |---|---|---|---|---|---|
+| Jobgether | [SDE2-Backend](https://www.remotebackendjobs.com/cmybf5b340akuc179x2f6la91-sde2-backend?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  |  | Dec 31 |
+| Jobgether | [Data Engineer I](https://www.remotebackendjobs.com/cmybf5b340akxc1793iz1umr0-data-engineer-i?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | entry |  | Dec 31 |
+| Jobgether | [Salesforce Commerce Cloud (SFCC) Backend Developer](https://www.remotebackendjobs.com/cmybf5b350al4c179egguzexk-salesforce-commerce-cloud-sfcc-backend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  |  | Dec 31 |
+| Databricks | [Manager - FDE (Forward Deployed Engineering)](https://www.remotebackendjobs.com/cmyb231ys03w4c1792q3ou031-manager-fde-forward-deployed-engineering?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | manager |  | Dec 31 |
+| G2i | [Machine Design Engineer, SolidWorks (AI Task Creation)](https://www.remotebackendjobs.com/cmyati45000yavwjgjiy4qcd4-machine-design-engineer-solidworks-ai-task-creation?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | mid |  | Dec 30 |
+| G2i | [Parametric CAD Engineer, CadQuery and FreeCAD (AI Task Creation)](https://www.remotebackendjobs.com/cmyati45000y9vwjg1qft5625-parametric-cad-engineer-cadquery-and-freecad-ai-task-creation?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | mid |  | Dec 30 |
+| First Advantage | [Lead Cloud Engineer](https://www.remotebackendjobs.com/cmya82mat5f7q10xpjyrqqbfg-lead-cloud-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 30 |
+| WIN Home Inspection | [Data Engineer](https://www.remotebackendjobs.com/cmya822ve5f7d10xpl7iriy2p-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | APAC |  |  | Dec 30 |
+| Netrix Global | [AI / Agent Developer](https://www.remotebackendjobs.com/cmya4hiq15d8310xptuu7rcm7-ai-agent-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | mid |  | Dec 30 |
+| Rackspace US | [Software Developer IV-IN](https://www.remotebackendjobs.com/cmya3s9us5d3a10xp3zke6z9r-software-developer-iv-in?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 30 |
+| Prolific | [DevEx Engineering Manager](https://www.remotebackendjobs.com/cmya3sird5d3m10xpwv2s3fl8-devex-engineering-manager?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | manager |  | Dec 30 |
+| Jobgether | [AI Infrastructure Engineer](https://www.remotebackendjobs.com/cmy9zqiyf5b3a10xptooa9y1u-ai-infrastructure-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  |  | Dec 30 |
 | Convera | [Senior Software Engineer](https://www.remotebackendjobs.com/cmy99rkgy4y8g10xp1d21zdzv-senior-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | APAC | senior |  | Dec 29 |
+| Eurofins | [Lead Engineer (.Net + Angular)](https://www.remotebackendjobs.com/cmya83aqn5f8a10xp7cw1hmf3-lead-engineer-net-angular?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
+| Eurofins | [Fullstack Lead (.Net + Angular)](https://www.remotebackendjobs.com/cmya83aqn5f8b10xpbanjdwxw-fullstack-lead-net-angular?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
+| Eurofins | [Lead .Net Developer](https://www.remotebackendjobs.com/cmya83aqn5f8c10xpacojtkrb-lead-net-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
+| Eurofins | [Lead Developer (.Net + Angular)](https://www.remotebackendjobs.com/cmya83aqn5f8d10xp9vrhujar-lead-developer-net-angular?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
+| Zscaler | [Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)](https://www.remotebackendjobs.com/cmya3ssdu5d3r10xp69l39pka-sr-site-reliability-engineer-linuxnetwork-troubleshootingautomation?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
 | Rezifi | [Full Stack Developer Fresher](https://www.remotebackendjobs.com/cmy8ocguv4me010xpnixu7kg4-full-stack-developer-fresher?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  | $8k–$10k | Dec 29 |
 | Rezifi | [AI Engineer Fresher](https://www.remotebackendjobs.com/cmy8ocguv4me210xpdwum9pw1-ai-engineer-fresher?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  | $8k–$10k | Dec 29 |
 | Rezifi | [Backend Developer Fresher](https://www.remotebackendjobs.com/cmy8ocguv4me310xpzkpq1prk-backend-developer-fresher?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  | $8k–$10k | Dec 29 |
@@ -93,11 +108,13 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Jobgether | [Data Engineer](https://www.remotebackendjobs.com/cmy8k9otq4k9d10xp6ebhiht2-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  |  | Dec 29 |
 | Jobgether | [Lead Backend Engineer - Platform Data](https://www.remotebackendjobs.com/cmy8fzq1x4i0e10xp9i6xu7i7-lead-backend-engineer-platform-data?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
 | Jobgether | [Sr. Data Engineer](https://www.remotebackendjobs.com/cmy8fzq1x4i0f10xpalhb1umd-sr-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
+| Hitachi Solutions | [AI Engineer](https://www.remotebackendjobs.com/cmy9v8dsb590710xp2uxx0chk-ai-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | mid |  | Dec 29 |
 | Data Coach | [Sr. Data Engineer](https://www.remotebackendjobs.com/cmy9qxh2q56w910xp4zae8j1o-sr-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
 | MongoDB | [Software Engineer 3, Enterprise Advanced](https://www.remotebackendjobs.com/cmy9e2zpe50cy10xp78aog1vz-software-engineer-3-enterprise-advanced?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 29 |
 | Yestonite | [Backend Developer](https://www.remotebackendjobs.com/cmy7ymezy499010xpjzw2c5ga-backend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide |  |  | Dec 28 |
 | Oowlish | [Senior SDET (Java & Selenium)](https://www.remotebackendjobs.com/cmy7ucoq8478e10xp2hf7s2p9-senior-sdet-java-selenium?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | senior |  | Dec 28 |
 | G2i | [Quantum Computing Expert - AI Research Project](https://www.remotebackendjobs.com/cmy7ucoq8478f10xptg0tjhgs-quantum-computing-expert-ai-research-project?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide |  |  | Dec 28 |
+| Fello | [Staff Software Engineer, GTM AI Platform](https://www.remotebackendjobs.com/cmyakxtpz5lqe10xp51k7udtn-staff-software-engineer-gtm-ai-platform?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 28 |
 | Version 1 | [Oracle Cloud SCM Procurement Functional Consultant](https://www.remotebackendjobs.com/cmy8sn7an4owy10xpkiiy0bo5-oracle-cloud-scm-procurement-functional-consultant?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | mid |  | Dec 28 |
 | Kiss My Apps | [Senior/Staff Payment Backend Engineer (AI-first)](https://www.remotebackendjobs.com/cmy7hhf7k40r010xp2oxp1n2s-seniorstaff-payment-backend-engineer-ai-first?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | staff |  | Dec 28 |
 | HighLevel | [Lead Backend Engineer - Platform Data](https://www.remotebackendjobs.com/cmy78wjca3uxr10xpp78ze6ex-lead-backend-engineer-platform-data?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 28 |
@@ -111,7 +128,6 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Zscaler | [Sr. Staff Software Development Engineer - Go + Microservices](https://www.remotebackendjobs.com/cmy877etg4dgx10xpnb5teuln-sr-staff-software-development-engineer-go-microservices?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 28 |
 | Zscaler | [Staff Software Development Engineer (Backend Dev - C/Linux)](https://www.remotebackendjobs.com/cmy877etg4dh310xprf07nz4b-staff-software-development-engineer-backend-dev-clinux?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 28 |
 | Zscaler | [Principal DevOps Engineer](https://www.remotebackendjobs.com/cmy877etj4dih10xpbor26bes-principal-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | principal |  | Dec 28 |
-| Zscaler | [Senior Manager, Software Development Engineering (Backend - Java)](https://www.remotebackendjobs.com/cmy877eth4dh910xpjqqdzokh-senior-manager-software-development-engineering-backend-java?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | manager |  | Dec 28 |
 | Zscaler | [Staff Software Development Engineer (Backend Dev - C/C++)](https://www.remotebackendjobs.com/cmy877eth4dha10xp1uembo4l-staff-software-development-engineer-backend-dev-cc?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 28 |
 | Zscaler | [Sr. Staff Software Development Engineer (Backend Dev - C/Linux)](https://www.remotebackendjobs.com/cmy877eth4dhd10xpw6ohz1wy-sr-staff-software-development-engineer-backend-dev-clinux?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 28 |
 | Zscaler | [Principal Software Development Engineer - Rust](https://www.remotebackendjobs.com/cmy877eth4dhi10xpqlf3m4cj-principal-software-development-engineer-rust?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | principal |  | Dec 28 |
@@ -119,7 +135,6 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Zscaler | [Sr. Software Development Engineer (Backend Dev - C)](https://www.remotebackendjobs.com/cmy877eth4dhk10xpabywq5lk-sr-software-development-engineer-backend-dev-c?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 28 |
 | Zscaler | [Escalation Engineer - ZIA/ZPA](https://www.remotebackendjobs.com/cmy877etk4dij10xpmnlbegdk-escalation-engineer-ziazpa?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  |  | Dec 28 |
 | Zscaler | [Staff Software Development Engineer - Java/Go + Distributed Systems](https://www.remotebackendjobs.com/cmy877eth4dhn10xpi2lwfyx6-staff-software-development-engineer-javago-distributed-systems?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 28 |
-| Zscaler | [Sr. Staff Engineer - DevOps](https://www.remotebackendjobs.com/cmy877etk4dik10xpx6vy1avp-sr-staff-engineer-devops?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 28 |
 | Zscaler | [Principal Software Development Engineer - Agentic Systems](https://www.remotebackendjobs.com/cmy877eti4dho10xpb8zpulxm-principal-software-development-engineer-agentic-systems?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | principal |  | Dec 28 |
 | Zscaler | [Staff Software Development Engineer - Golang/Python + Networking](https://www.remotebackendjobs.com/cmy877eti4dhp10xpxpe7re93-staff-software-development-engineer-golangpython-networking?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 28 |
 | Zscaler | [Senior Staff Software Development Engineer - Rust + Networking](https://www.remotebackendjobs.com/cmy877eti4dhs10xpft64wmsf-senior-staff-software-development-engineer-rust-networking?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 28 |
@@ -215,33 +230,16 @@ More on [remotefrontendjobs.com](https://www.remotefrontendjobs.com/?utm_source=
 | Akamai Technologies | [Site Reliability Engineer II..](https://www.remotebackendjobs.com/cmxx08xn91ybnjgf21v2ofuru-site-reliability-engineer-ii?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | mid |  | Dec 21 |
 | TJX | [Staff Engineer – Integration Platforms](https://www.remotebackendjobs.com/cmxwnk4jc1so1jgf2wolbgs22-staff-engineer-integration-platforms?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 21 |
 | Harris | [Senior Software Engineer](https://www.remotebackendjobs.com/cmxwj3mmv1qzkjgf277w9z86z-senior-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 20 |
-| BrowserStack | [Customer Engineering Manager](https://www.remotebackendjobs.com/cmxxhdpmy2785jgf2hfuanm1j-customer-engineering-manager?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Asia | manager |  | Dec 20 |
-| 1-StopAsia | [Freelance SQL Server DBA: Across Translation Server Performance (Urgent, Remote)](https://www.remotebackendjobs.com/cmxvtdpkw1g1ujgf2d5jh70ac-freelance-sql-server-dba-across-translation-server-performance-urgent-remote?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  |  | Dec 20 |
-| Albert-Learning | [Full stack web developer](https://www.remotebackendjobs.com/cmxvtdpkx1g2ejgf2jxufp73r-full-stack-web-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  |  | Dec 20 |
-| TriluxTech | [DevOps Engineer](https://www.remotebackendjobs.com/cmxvkt2ej1cpgjgf2za4xp6gz-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 20 |
-| Answerrocket | [Principal AI & Data Engineer](https://www.remotebackendjobs.com/cmxvgj0kh1ayujgf211iwkr9z-principal-ai-data-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | principal |  | Dec 20 |
-| Hyre | [Full Stack Developer – Agentic AI & Automation](https://www.remotebackendjobs.com/cmxvc8eay1496jgf2l7it6d4e-full-stack-developer-agentic-ai-automation?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Latin America, Asia, Africa |  |  | Dec 20 |
-| SproutsAI | [Senior Backend Developer](https://www.remotebackendjobs.com/cmxvc8eaz149djgf2zkio1iyf-senior-backend-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 20 |
-| Turing | [Forward Deployed Engineer](https://www.remotebackendjobs.com/cmxwetu9l1pcnjgf21yvhrkif-forward-deployed-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  |  | Dec 19 |
-| Earnin | [Senior Software Engineer](https://www.remotebackendjobs.com/cmxvxobbk1htojgf23bgc6v6n-senior-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 19 |
-| Rackspace | [Azure Cloud Engineer I](https://www.remotebackendjobs.com/cmxvtd9y81g19jgf21bj4c6hn-azure-cloud-engineer-i?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Asia | senior |  | Dec 19 |
-| Circana | [Senior DevOps Engineer](https://www.remotebackendjobs.com/cmxtsimbc0hz7jgf23izdjpcs-senior-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 19 |
-| Victoria Metrics | [Technical Expert Engineer (APAC, remote)](https://www.remotebackendjobs.com/cmxto83780g9mjgf2hviox3xv-technical-expert-engineer-apac-remote?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | North America, Europe, Asia, Oceania | entry |  | Dec 18 |
-| Wansom AI | [Senior Full-Stack Engineer (Next.js / TypeScript)](https://www.remotebackendjobs.com/cmxto83780g9rjgf29ardzvd2-senior-full-stack-engineer-nextjs-typescript?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | senior |  | Dec 18 |
-| Oscilar | [Sr. Staff+ Infrastructure/Site Reliability Engineer (SRE)](https://www.remotebackendjobs.com/cmxtk7zhe0ep9jgf21331ph8t-sr-staff-infrastructuresite-reliability-engineer-sre?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | staff |  | Dec 18 |
-| Leantechniques | [Senior .NET Engineer](https://www.remotebackendjobs.com/cmxtk7vkd0ep1jgf2hjqn6vq2-senior-net-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | senior |  | Dec 18 |
-| Exavalu | [Sr. Developer Azure App](https://www.remotebackendjobs.com/cmxxhegjn278mjgf2ogsausvj-sr-developer-azure-app?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 18 |
-| Forbes | [Data Engineering Manager](https://www.remotebackendjobs.com/cmxxhegk3278sjgf27atzfzcu-data-engineering-manager?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | manager |  | Dec 18 |
 
 More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
-## Java (39)
+## Java (31)
 
 | Company | Role | Open to | Level | Pay / year | Posted |
 |---|---|---|---|---|---|
+| Databricks | [Manager - FDE (Forward Deployed Engineering)](https://www.remotejavajobs.com/cmyb231ys03w4c1792q3ou031-manager-fde-forward-deployed-engineering?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | manager |  | Dec 31 |
 | Oowlish | [Senior SDET (Java & Selenium)](https://www.remotejavajobs.com/cmy7ucoq8478e10xp2hf7s2p9-senior-sdet-java-selenium?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | senior |  | Dec 28 |
 | Zscaler | [Staff Software Development Engineer (Browser Dev + Android)](https://www.remotejavajobs.com/cmy877etg4dh010xpnvemsfwq-staff-software-development-engineer-browser-dev-android?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 28 |
-| Zscaler | [Senior Manager, Software Development Engineering (Backend - Java)](https://www.remotejavajobs.com/cmy877eth4dh910xpjqqdzokh-senior-manager-software-development-engineering-backend-java?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | manager |  | Dec 28 |
 | Zscaler | [Sr. Software Development Engineer - Java/ Agentic AI/ Big Data](https://www.remotejavajobs.com/cmy877eth4dhj10xpmyw8zl6v-sr-software-development-engineer-java-agentic-ai-big-data?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 28 |
 | Zscaler | [Staff Software Development Engineer - Java/Go + Distributed Systems](https://www.remotejavajobs.com/cmy877eth4dhn10xpi2lwfyx6-staff-software-development-engineer-javago-distributed-systems?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | staff |  | Dec 28 |
 | Sopra Steria | [Java & React - Fullstack Lead](https://www.remotejavajobs.com/cmy82xj9t4bcn10xpkz8w6kir-java-react-fullstack-lead?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 28 |
@@ -270,14 +268,6 @@ More on [remotebackendjobs.com](https://www.remotebackendjobs.com/?utm_source=gi
 | Twilio | [Software Engineer (L2)](https://www.remotejavajobs.com/cmxkqpz5o0pprvworvimmwfly-software-engineer-l2?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | mid |  | Dec 12 |
 | Vivantify Technology Solutions India Pvt. | [Senior Software Engineer](https://www.remotejavajobs.com/cmxjba0q006uhvworsy1p4xgj-senior-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 11 |
 | HYPR | [Senior Software Engineer - AgentPass](https://www.remotejavajobs.com/cmxj6ztfv05c9vwor4nkg4z64-senior-software-engineer-agentpass?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | senior |  | Dec 11 |
-| Juakali | [Senior DevOps Engineer](https://www.remotejavajobs.com/cmxilk2rs0egq6f11ck9ti6k0-senior-devops-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | senior |  | Dec 11 |
-| Jobgether | [Software Engineer (L2), Applied Search](https://www.remotejavajobs.com/cmxih9tme0coy6f11k7n0913l-software-engineer-l2-applied-search?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India |  |  | Dec 11 |
-| Blink Charging | [Senior Software Engineer (AI)](https://www.remotejavajobs.com/cmxih9qb20co96f11fs4benjj-senior-software-engineer-ai?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 11 |
-| Mashreq | [Senior Dev engineer-Back End.Mashreq Gold & Plus - CASA team](https://www.remotejavajobs.com/cmxi8p3ol09yj6f114scv1myj-senior-dev-engineer-back-endmashreq-gold-plus-casa-team?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | senior |  | Dec 10 |
-| Sprinto | [Full-Stack Engineer](https://www.remotejavajobs.com/cmxkv0g650rfdvworcy587sy3-full-stack-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | entry |  | Dec 10 |
-| Toast | [Staff Software Engineer](https://www.remotejavajobs.com/cmxi04ovf070e6f11ks0rzz1r-staff-software-engineer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | staff |  | Dec 10 |
-| Hivex | [Java developer](https://www.remotejavajobs.com/cmxhvu6rf05e46f117di6jmpt-java-developer?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | Worldwide | mid |  | Dec 10 |
-| Chegg | [Software Engineer II](https://www.remotejavajobs.com/cmxhn9i5b02a46f11309v7umg-software-engineer-ii?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo) | India | mid |  | Dec 10 |
 
 More on [remotejavajobs.com](https://www.remotejavajobs.com/?utm_source=github&utm_medium=referral&utm_campaign=jobs-repo).
 
